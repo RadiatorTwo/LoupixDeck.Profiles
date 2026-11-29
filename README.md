@@ -34,7 +34,7 @@ profiles/
       profile.json         name, description, version, tags, ...
       <profile-id>.loupixprofile
       preview.png          main image shown in the app (or preview.jpg)
-      screenshots/         optional, up to 6 PNG or JPEG files
+      screenshots/         optional, up to 15 PNG or JPEG files
       README.md            optional, longer description
 scripts/build_index.py     validates submissions and builds index.json
 templates/profile.json     starting point for your profile.json

@@ -25,7 +25,7 @@ profiles/<your-github-name>/<profile-id>/
 | `<profile-id>.loupixprofile` | yes | the exported package, renamed to the profile id, max 20 MB |
 | `profile.json` | yes | copy [`templates/profile.json`](templates/profile.json) and fill it in |
 | `preview.png` or `preview.jpg` | yes | a photo or screenshot of the device with the profile, max 2 MB |
-| `screenshots/*.png` | no | up to 6 more images, max 2 MB each |
+| `screenshots/*.png` | no | up to 15 more images, max 2 MB each |
 | `README.md` | no | longer description, setup notes |
 
 `profile.json` fields:
