@@ -1,0 +1,11 @@
+{
+  "$schema": "../../../profile.schema.json",
+  "id": "360-creator-win-lin-mac",
+  "name": "360 Creator",
+  "description": "A single cross-platform profile to launch and control most editing software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam and more. It works with the Art Craft suite, too. Press one LED button to recall a workstation, keep pressing the same LED button for the next workstation pages. LED Buttons are color coded according to the software they control. The 360 Creator profile uses scripts to launch and control apps independently from your OS. 100% cross platform.",
+  "author": "Rand0mB0y",
+  "version": "1.0.1",
+  "license": "CC-BY-4.0",
+  "tags": [ "creative", "photoshop", "adobe", "premiere", "digikam", "artcraft", "photocraft", "music", "pro tools", "video" ],
+  "platforms": [ "Windows", "Linux", "macOS" ]
+}
