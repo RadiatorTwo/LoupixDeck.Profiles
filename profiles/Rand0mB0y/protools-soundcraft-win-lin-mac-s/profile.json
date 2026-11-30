@@ -1,0 +1,11 @@
+{
+  "$schema": "../../../profile.schema.json",
+  "id": "protools-soundcraft-win-lin-mac-s",
+  "name": "Pro Tools / SoundCraft",
+  "description": "Scroll, scrub and zoom using dials allow faster and more precise editing. Plus quick action buttons at your finger tips helps you entering the right zone when tracking your own instrument. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS. Compatible with Pro Tools and SoundCraft DAWs.",
+  "author": "Rand0mB0y",
+  "version": "1.0.1",
+  "license": "CC-BY-4.0",
+  "tags": [ "daw", "music", "protools", "soundcraft", "production", "score" ],
+  "platforms": [ "Windows", "Linux", "macOS" ]
+}
