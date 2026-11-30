@@ -7,7 +7,7 @@
       "description": "A single cross-platform profile to launch and control most editing software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam and more. It works with the Art Craft suite, too. Press one LED button to recall a workstation, keep pressing the same LED button for the next workstation pages. LED Buttons are color coded according to the software they control. The 360 Creator profile uses scripts to launch and control apps independently from your OS. 100% cross platform.",
       "author": "Rand0mB0y",
       "version": "1.0.1",
-      "updatedAt": "2026-11-29T19:00:52Z",
+      "updatedAt": "2026-11-29T20:04:35Z",
       "license": "CC-BY-4.0",
       "tags": [
         "creative",
@@ -187,12 +187,21 @@
       "appVersion": "1.69.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/preview.png",
       "screenshots": [
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/0-home-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/0-home-page2-folder1-adobe.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/0-home-page2-folder2-fossart.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/0-home-page2-folder3-artcraft.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/1-browsing-page1.png",
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/2-digikam-page1.png",
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/3-photoshop-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/3-photoshop-page2.png",
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/4-premiere-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/4-premiere-page2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/5-obs-buttons1.png",
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/5-obs-buttons2.png",
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/6-protools-page1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/7-calcpad-page1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/7-calcpad-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/screenshots/device-page1.png"
       ],
       "package": {
         "fileName": "360-creator-win-lin-mac.loupixprofile",
@@ -207,7 +216,7 @@
       "description": "A single cross-platform profile to launch and control most editing software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam and more. It works with the Art Craft suite, too. Press one LED button to recall a workstation, keep pressing the same LED button for the next workstation pages. LED Buttons are color coded according to the software they control. The 360 Creator profile uses scripts to launch and control apps independently from your OS. 100% cross platform.",
       "author": "Rand0mB0y",
       "version": "1.0.1",
-      "updatedAt": "2026-11-29T19:06:02Z",
+      "updatedAt": "2026-11-29T20:08:12Z",
       "license": "CC-BY-4.0",
       "tags": [
         "creative",
@@ -395,12 +404,21 @@
       "appVersion": "1.69.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/preview.png",
       "screenshots": [
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/0-home-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/0-home-page2-folder1-adobe.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/0-home-page2-folder2-fossart.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/0-home-page2-folder3-artcraft.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/0-home-page2-folder4-bookmarks.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/0-home-page2-folder5-messagging.png",
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/1-photoshop-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/1-photoshop-page2.png",
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/2-premiere-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/2-premiere-page2.png",
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/3a-obs-page1-buttons2.png",
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/3b-protools-page1.png",
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/4-CalcPad-page1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/5-digiKam-page1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/5-digiKam-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/screenshots/device-page1.png"
       ],
       "package": {
         "fileName": "360-creator-win-lin-mac-s.loupixprofile",
