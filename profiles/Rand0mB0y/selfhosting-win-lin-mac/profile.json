@@ -2,9 +2,9 @@
   "$schema": "../../../profile.schema.json",
   "id": "selfhosting-win-lin-mac",
   "name": "Self-Hosting",
-  "description": "Access the GUI of most services and dash panels: GetHomepage, Home Assistant, Proxmox VE, TrueNAS, Immich, Jellyfin, AdGuard Home, Dockge, Syncthing, Paperless, unRAID, Nextcloud, Beszel, Norish, etc.",
+  "description": "Access the GUI of most services and dash panels: GetHomepage, Home Assistant, Proxmox VE, TrueNAS, Immich, Jellyfin, AdGuard Home, Dockge, Syncthing, Paperless, unRAID, Nextcloud, Beszel, Norish, etc. Left dials: media volume, playback and device brightness. Right dials: zoom, close/reopen, scroll, and cycle through browser tabs. 100% cross-platform: works on any OS.",
   "author": "Rand0mB0y",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "CC-BY-4.0",
   "tags": [ "selfhosting", "selfhost", "services", "dashboard", "jellyfin", "immich", "proxmox", "adguard", "truenas", "nextcloud" ],
   "platforms": [ "Windows", "Linux", "macOS" ]

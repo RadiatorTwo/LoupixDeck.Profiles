@@ -2,9 +2,9 @@
   "$schema": "../../../profile.schema.json",
   "id": "selfhosting-win-lin-mac-s",
   "name": "Self-Hosting",
-  "description": "Access the GUI of most services and dash panels: GetHomepage, Home Assistant, Proxmox VE, TrueNAS, Immich, Jellyfin, AdGuard Home, Dockge, Syncthing, Paperless, unRAID, Nextcloud, Beszel, Norish, etc.",
+  "description": "Access the GUI of most services and dash panels: GetHomepage, Home Assistant, Proxmox VE, TrueNAS, Immich, Jellyfin, AdGuard Home, Dockge, Syncthing, Paperless, unRAID, Nextcloud, Beszel, Norish, etc. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS.",
   "author": "Rand0mB0y",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "CC-BY-4.0",
   "tags": [ "selfhosting", "selfhost", "services", "dashboard", "jellyfin", "immich", "proxmox", "adguard", "truenas", "nextcloud" ],
   "platforms": [ "Windows", "Linux", "macOS" ]
