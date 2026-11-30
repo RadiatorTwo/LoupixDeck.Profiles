@@ -2,9 +2,9 @@
   "$schema": "../../../profile.schema.json",
   "id": "browsing-win-lin-mac-s",
   "name": "Browsing",
-  "description": "Multiple touch pages filled with handy links to the most common websites. Top dial: mouse scroll and close tabs. Bottom dial: cycle through and reopen tabs.",
+  "description": "Multiple touch pages filled with handy links to the most common websites that use a curated set of icons. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). It works on any OS.",
   "author": "Rand0mB0y",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "license": "CC-BY-4.0",
   "tags": [ "browser", "mail", "productivity", "media", "social", "messages", "whatsapp", "messenger", "entertainment", "websites" ],
   "platforms": [ "Windows", "Linux", "macOS" ]
