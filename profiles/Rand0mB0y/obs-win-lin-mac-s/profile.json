@@ -2,7 +2,7 @@
   "$schema": "../../../profile.schema.json",
   "id": "obs-win-lin-mac-s",
   "name": "OBS",
-  "description": "Enable recording/streaming, switch scenes, launch clips, mute/unmute sources and control volumes. All at your finger tips in a single stylish page. 100% cross-platform: works on any OS.",
+  "description": "Enable recording/streaming, switch scenes, launch clips, mute/unmute sources and control volumes. All at your finger tips in a single stylish page. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS.",
   "author": "Rand0mB0y",
   "version": "1.0.2",
   "license": "CC-BY-4.0",
