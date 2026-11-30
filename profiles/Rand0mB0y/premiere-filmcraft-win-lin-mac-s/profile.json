@@ -1,0 +1,11 @@
+{
+  "$schema": "../../../profile.schema.json",
+  "id": "premiere-filmcraft-win-lin-mac-s",
+  "name": "Premiere / FilmCraft",
+  "description": "Zoom in/out, scroll the timeline, control system volume, add markers, pick your tools, export and more; all using touch buttons and dials. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
+  "author": "Rand0mB0y",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "tags": [ "premiere", "filmcraft", "adobe", "artcraft", "video", "editing", "clip", "movie", "film", "short" ],
+  "platforms": [ "Windows", "Linux", "macOS" ]
+}
