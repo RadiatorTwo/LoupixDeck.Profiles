@@ -1,0 +1,11 @@
+{
+  "$schema": "../../../profile.schema.json",
+  "id": "calcpad-win-lin-mac",
+  "name": "CalcPad",
+  "description": "Turn your device into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. Launch your calculator by tapping the calc icon. 100% cross-platform: it uses a combination of macros and small scripts to launch the correct calculator app whether you are on Windows, macOS or Linux. Windows users: compatible with W10/W11 and runs a single instance of the calculator via script, which is otherwise no longer natively supported by Microsoft. Linux users: it works with GNOME, KDE, Xfce, Cinnamon and minimal, on Wayland and X11.",
+  "author": "Rand0mB0y",
+  "version": "1.0.2",
+  "license": "CC-BY-4.0",
+  "tags": [ "calculator", "math", "calc", "numpad", "num", "pad", "cinnamon", "gnome", "kde", "xfce" ],
+  "platforms": [ "Windows", "macOS", "Linux" ]
+}

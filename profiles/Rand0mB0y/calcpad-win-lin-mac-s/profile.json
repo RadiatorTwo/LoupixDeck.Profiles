@@ -2,9 +2,9 @@
   "$schema": "../../../profile.schema.json",
   "id": "calcpad-win-lin-mac-s",
   "name": "CalcPad",
-  "description": "Turn your Live S into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. When using a calculator, push the top dial for totals and bottom dial to reset.",
+  "description": "Turn your Live S into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. When using a calculator, push the top dial for totals and bottom dial to reset. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). It works on any OS.",
   "author": "Rand0mB0y",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "license": "CC-BY-4.0",
   "tags": [ "calculator", "math", "calc", "numpad", "num", "pad" ],
   "platforms": [ "Windows", "Linux", "macOS" ]
