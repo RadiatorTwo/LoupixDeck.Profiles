@@ -4,10 +4,10 @@
     {
       "id": "360-creator-win-lin-mac",
       "name": "360 Creator",
-      "description": "A single cross-platform profile to launch and control most editing software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam and more. It works with the Art Craft suite, too. Press one LED button to recall a workstation, keep pressing the same LED button for the next workstation pages. LED Buttons are color coded according to the software they control. The 360 Creator profile uses scripts to launch and control apps independently from your OS. 100% cross platform.",
+      "description": "A single cross-platform profile to launch and control most software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam, etc. It works with the ArtCraft suite, too. Press an LED button to recall a workstation, keep pressing the same LED button for next WS pages. LED Buttons are color coded according to the SW they control. 100% cross-platform: the 360 Creator profile uses a combination of macros and shell commands to launch and control apps independently from your OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-29T20:04:35Z",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-30T22:46:41+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "creative",
@@ -206,17 +206,17 @@
       "package": {
         "fileName": "360-creator-win-lin-mac.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/360-creator-win-lin-mac.loupixprofile",
-        "sha256": "3ba7210d944f175af5d32bf2a8676a4bc7c55a998102b81696660e566fb38936",
-        "size": 1500134
+        "sha256": "585b004d92202e7c4157662a28e468f4f880be835eb2770090f4f0f99a7ecf32",
+        "size": 1500395
       }
     },
     {
       "id": "360-creator-win-lin-mac-s",
       "name": "360 Creator",
-      "description": "A single cross-platform profile to launch and control most editing software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam and more. It works with the Art Craft suite, too. Press one LED button to recall a workstation, keep pressing the same LED button for the next workstation pages. LED Buttons are color coded according to the software they control. The 360 Creator profile uses scripts to launch and control apps independently from your OS. 100% cross platform.",
+      "description": "A single cross-platform profile to launch and control most software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam, etc. It works with the ArtCraft suite, too. Press an LED button to recall a workstation, keep pressing the same LED button for next WS pages. LED Buttons are color coded according to the SW they control. 100% cross-platform: the 360 Creator profile uses a combination of macros and shell commands to launch and control apps independently from your OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-29T20:08:12Z",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-30T22:46:41+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "creative",
@@ -423,17 +423,17 @@
       "package": {
         "fileName": "360-creator-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/360-creator-win-lin-mac-s.loupixprofile",
-        "sha256": "ef800d4536ef0e49d5b1c7eadbc0f83701f6882901501c37a26516e2c4b6fb94",
-        "size": 1216297
+        "sha256": "72eb3d4e1188541bc1bea92a9924b03ed400839182185d93a4b8972d2659e477",
+        "size": 1216507
       }
     },
     {
-      "id": "artcraft-folder-lin",
+      "id": "artcraft-folder-win-lin-mac",
       "name": "ArtCraft Folder",
-      "description": "Launch ArtCraft apps via familiar icons and colors. To use it, after importing, copy/paste the main ArtCraft button in any of your workspaces. It will create automatically a folder including all the other app-specific buttons.",
+      "description": "Launch ArtCraft apps via familiar icons and colors. To use it, after importing, copy/paste the main ArtCraft button in any of your workspaces. It will create automatically a folder including all the other app-specific buttons. 100% cross-platform: it uses a combination of macros and small scripts to launch the correct apps whether you are on Windows, macOS or Linux.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-20T09:48:56+01:00",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-30T22:46:19+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "artcraft",
@@ -448,6 +448,8 @@
         "word"
       ],
       "platforms": [
+        "Windows",
+        "macOS",
         "Linux"
       ],
       "kind": "Workspace",
@@ -461,33 +463,78 @@
       "requiredPlugins": [],
       "commands": [
         "System.LaunchApp",
-        "System.OpenFolder"
+        "System.Macro",
+        "System.OpenFolder",
+        "System.Shell",
+        "open -a 'ArtCraft Launcher'",
+        "open -a CADCraft",
+        "open -a DeckCraft",
+        "open -a DesignCraft",
+        "open -a EffectCraft",
+        "open -a FigCraft",
+        "open -a FilmCraft",
+        "open -a GridCraft",
+        "open -a LightCraft",
+        "open -a PhotoCraft",
+        "open -a SolidCraft",
+        "open -a SoundCraft",
+        "open -a VectorCraft",
+        "open -a WordCraft",
+        "sh -c 'if pgrep -x artcraft-launcher >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.artcraft-launcher 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v artcraft-launcher >/dev/null; then exec artcraft-launcher; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.artcraft-launcher; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.artcraft-launcher; fi'",
+        "sh -c 'if pgrep -x cadcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.cadcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v cadcraft >/dev/null; then exec cadcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.cadcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.cadcraft; fi'",
+        "sh -c 'if pgrep -x deckcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.deckcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v deckcraft >/dev/null; then exec deckcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.deckcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.deckcraft; fi'",
+        "sh -c 'if pgrep -x designcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.designcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v designcraft >/dev/null; then exec designcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.designcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.designcraft; fi'",
+        "sh -c 'if pgrep -x effectcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.effectcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v effectcraft >/dev/null; then exec effectcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.effectcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.effectcraft; fi'",
+        "sh -c 'if pgrep -x figcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.figcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v figcraft >/dev/null; then exec figcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.figcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.figcraft; fi'",
+        "sh -c 'if pgrep -x filmcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.filmcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v filmcraft >/dev/null; then exec filmcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.filmcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.filmcraft; fi'",
+        "sh -c 'if pgrep -x gridcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.gridcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v gridcraft >/dev/null; then exec gridcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.gridcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.gridcraft; fi'",
+        "sh -c 'if pgrep -x lightcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.lightcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v lightcraft >/dev/null; then exec lightcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.lightcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.lightcraft; fi'",
+        "sh -c 'if pgrep -x photocraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.photocraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v photocraft >/dev/null; then exec photocraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.photocraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.photocraft; fi'",
+        "sh -c 'if pgrep -x solidcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s io.tangencylabs.solidcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.solidcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v solidcraft >/dev/null; then exec solidcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch io.tangencylabs.solidcraft; elif command -v flatpak >/dev/null; then exec flatpak run io.tangencylabs.solidcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.solidcraft; fi'",
+        "sh -c 'if pgrep -x soundcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.soundcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v soundcraft >/dev/null; then exec soundcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.soundcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.soundcraft; fi'",
+        "sh -c 'if pgrep -x vectorcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.vectorcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v vectorcraft >/dev/null; then exec vectorcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.vectorcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.vectorcraft; fi'",
+        "sh -c 'if pgrep -x wordcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.wordcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v wordcraft >/dev/null; then exec wordcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.wordcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.wordcraft; fi'"
       ],
-      "macros": [],
+      "macros": [
+        "ArtCraft - Launch CADCraft",
+        "ArtCraft - Launch DeckCraft",
+        "ArtCraft - Launch DesignCraft",
+        "ArtCraft - Launch EffectCraft",
+        "ArtCraft - Launch FigCraft",
+        "ArtCraft - Launch FilmCraft",
+        "ArtCraft - Launch GridCraft",
+        "ArtCraft - Launch Launcher",
+        "ArtCraft - Launch LightCraft",
+        "ArtCraft - Launch PhotoCraft",
+        "ArtCraft - Launch SolidCraft",
+        "ArtCraft - Launch SoundCraft",
+        "ArtCraft - Launch VectorCraft",
+        "ArtCraft - Launch WordCraft"
+      ],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin/screenshots/buttons-page-0.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin/screenshots/device-folder-opened.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin/screenshots/device-folder-to-be-open.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin/screenshots/how-to-install.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac/screenshots/device-folder-closed.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac/screenshots/device-folder-opened-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac/screenshots/device-folder-opened-page2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac/screenshots/how-to-install.png"
       ],
       "package": {
-        "fileName": "artcraft-folder-lin.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin/artcraft-folder-lin.loupixprofile",
-        "sha256": "250946b214d0e1103c1988eea90e7330bfeda07254f72542b92a5ebeabb69ad4",
-        "size": 13713
+        "fileName": "artcraft-folder-win-lin-mac.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac/artcraft-folder-win-lin-mac.loupixprofile",
+        "sha256": "8bb38ea8d5060f1b8848fc11260f32aac53d52e72dc2e2c24939ddc1d33c6eda",
+        "size": 47613
       }
     },
     {
-      "id": "artcraft-folder-lin-s",
+      "id": "artcraft-folder-win-lin-mac-s",
       "name": "ArtCraft Folder",
-      "description": "Launch ArtCraft apps via familiar icons and colors. To use it, after importing, copy/paste the main ArtCraft button in any of your workspaces. It will create automatically a folder including all the other app-specific buttons.",
+      "description": "Launch ArtCraft apps via familiar icons and colors. To use it, after importing, copy/paste the main ArtCraft button in any of your workspaces. It will create automatically a folder including all the other app-specific buttons. 100% cross-platform: it uses a combination of macros and small scripts to launch the correct apps whether you are on Windows, macOS or Linux.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-20T09:48:56+01:00",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-30T22:46:19+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "artcraft",
@@ -502,6 +549,8 @@
         "word"
       ],
       "platforms": [
+        "Windows",
+        "macOS",
         "Linux"
       ],
       "kind": "Workspace",
@@ -514,143 +563,79 @@
       },
       "requiredPlugins": [],
       "commands": [
-        "System.GotoWorkspace",
         "System.LaunchApp",
-        "System.OpenFolder"
+        "System.Macro",
+        "System.OpenFolder",
+        "System.Shell",
+        "open -a 'ArtCraft Launcher'",
+        "open -a CADCraft",
+        "open -a DeckCraft",
+        "open -a DesignCraft",
+        "open -a EffectCraft",
+        "open -a FigCraft",
+        "open -a FilmCraft",
+        "open -a GridCraft",
+        "open -a LightCraft",
+        "open -a PhotoCraft",
+        "open -a SolidCraft",
+        "open -a SoundCraft",
+        "open -a VectorCraft",
+        "open -a WordCraft",
+        "sh -c 'if pgrep -x artcraft-launcher >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.artcraft-launcher 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v artcraft-launcher >/dev/null; then exec artcraft-launcher; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.artcraft-launcher; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.artcraft-launcher; fi'",
+        "sh -c 'if pgrep -x cadcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.cadcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v cadcraft >/dev/null; then exec cadcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.cadcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.cadcraft; fi'",
+        "sh -c 'if pgrep -x deckcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.deckcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v deckcraft >/dev/null; then exec deckcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.deckcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.deckcraft; fi'",
+        "sh -c 'if pgrep -x designcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.designcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v designcraft >/dev/null; then exec designcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.designcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.designcraft; fi'",
+        "sh -c 'if pgrep -x effectcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.effectcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v effectcraft >/dev/null; then exec effectcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.effectcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.effectcraft; fi'",
+        "sh -c 'if pgrep -x figcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.figcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v figcraft >/dev/null; then exec figcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.figcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.figcraft; fi'",
+        "sh -c 'if pgrep -x filmcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.filmcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v filmcraft >/dev/null; then exec filmcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.filmcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.filmcraft; fi'",
+        "sh -c 'if pgrep -x gridcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.gridcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v gridcraft >/dev/null; then exec gridcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.gridcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.gridcraft; fi'",
+        "sh -c 'if pgrep -x lightcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.lightcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v lightcraft >/dev/null; then exec lightcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.lightcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.lightcraft; fi'",
+        "sh -c 'if pgrep -x photocraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.photocraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v photocraft >/dev/null; then exec photocraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.photocraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.photocraft; fi'",
+        "sh -c 'if pgrep -x solidcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s io.tangencylabs.solidcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.solidcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v solidcraft >/dev/null; then exec solidcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch io.tangencylabs.solidcraft; elif command -v flatpak >/dev/null; then exec flatpak run io.tangencylabs.solidcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.solidcraft; fi'",
+        "sh -c 'if pgrep -x soundcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.soundcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v soundcraft >/dev/null; then exec soundcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.soundcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.soundcraft; fi'",
+        "sh -c 'if pgrep -x vectorcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.vectorcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v vectorcraft >/dev/null; then exec vectorcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.vectorcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.vectorcraft; fi'",
+        "sh -c 'if pgrep -x wordcraft >/dev/null; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateByWmClass s ai.storyteller.wordcraft 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v wordcraft >/dev/null; then exec wordcraft; elif command -v gtk-launch >/dev/null; then exec gtk-launch ai.storyteller.wordcraft; elif command -v flatpak >/dev/null; then exec flatpak run ai.storyteller.wordcraft; fi'"
       ],
-      "macros": [],
+      "macros": [
+        "ArtCraft - Launch CADCraft",
+        "ArtCraft - Launch DeckCraft",
+        "ArtCraft - Launch DesignCraft",
+        "ArtCraft - Launch EffectCraft",
+        "ArtCraft - Launch FigCraft",
+        "ArtCraft - Launch FilmCraft",
+        "ArtCraft - Launch GridCraft",
+        "ArtCraft - Launch Launcher",
+        "ArtCraft - Launch LightCraft",
+        "ArtCraft - Launch PhotoCraft",
+        "ArtCraft - Launch SolidCraft",
+        "ArtCraft - Launch SoundCraft",
+        "ArtCraft - Launch VectorCraft",
+        "ArtCraft - Launch WordCraft"
+      ],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin-s/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin-s/screenshots/buttons-page-0.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin-s/screenshots/device-folder-opened.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin-s/screenshots/device-folder-to-be-open.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin-s/screenshots/how-to-install.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac-s/screenshots/buttons-page-0.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac-s/screenshots/device-folder-opened.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac-s/screenshots/device-folder-to-be-open.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac-s/screenshots/how-to-install.png"
       ],
       "package": {
-        "fileName": "artcraft-folder-lin-s.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-lin-s/artcraft-folder-lin-s.loupixprofile",
-        "sha256": "b2d27bd8a4ddd94c64ccbe445b4ab8c54557fe050b4125bc7476a33cad8c714e",
-        "size": 226349
-      }
-    },
-    {
-      "id": "artcraft-folder-win",
-      "name": "ArtCraft Folder",
-      "description": "Launch ArtCraft apps via familiar icons and colors. To use it, after importing, copy/paste the main ArtCraft button in any of your workspaces. It will create automatically a folder including all the other app-specific buttons.",
-      "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-20T09:48:56+01:00",
-      "license": "CC-BY-4.0",
-      "tags": [
-        "artcraft",
-        "photocraft",
-        "filmcraft",
-        "effectcraft",
-        "soundcraft",
-        "lightcraft",
-        "graphics",
-        "daw",
-        "office",
-        "word"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "kind": "Workspace",
-      "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
-        "touchButtons": 14,
-        "rotaryButtons": 6,
-        "hasSideStrips": true
-      },
-      "requiredPlugins": [],
-      "commands": [
-        "System.LaunchApp",
-        "System.OpenFolder"
-      ],
-      "macros": [],
-      "formatVersion": 1,
-      "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win/preview.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win/screenshots/buttons-page-0.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win/screenshots/device-folder-opened.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win/screenshots/device-folder-to-be-open.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win/screenshots/how-to-install.png"
-      ],
-      "package": {
-        "fileName": "artcraft-folder-win.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win/artcraft-folder-win.loupixprofile",
-        "sha256": "3225b07ed2a0f1c31ff7d0cda710188eacd39c9449b158334b7dd68404aeca96",
-        "size": 14063
-      }
-    },
-    {
-      "id": "artcraft-folder-win-s",
-      "name": "ArtCraft Folder",
-      "description": "Launch ArtCraft apps via familiar icons and colors. To use it, after importing, copy/paste the main ArtCraft button in any of your workspaces. It will create automatically a folder including all the other app-specific buttons.",
-      "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-20T09:48:56+01:00",
-      "license": "CC-BY-4.0",
-      "tags": [
-        "artcraft",
-        "photocraft",
-        "filmcraft",
-        "effectcraft",
-        "soundcraft",
-        "lightcraft",
-        "graphics",
-        "daw",
-        "office",
-        "word"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "kind": "Workspace",
-      "device": {
-        "slug": "loupedeck-live-s",
-        "name": "Loupedeck Live S",
-        "touchButtons": 15,
-        "rotaryButtons": 2,
-        "hasSideStrips": false
-      },
-      "requiredPlugins": [],
-      "commands": [
-        "System.LaunchApp",
-        "System.OpenFolder"
-      ],
-      "macros": [],
-      "formatVersion": 1,
-      "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-s/preview.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-s/screenshots/buttons-page-0.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-s/screenshots/device-folder-opened.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-s/screenshots/device-folder-to-be-open.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-s/screenshots/how-to-install.png"
-      ],
-      "package": {
-        "fileName": "artcraft-folder-win-s.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-s/artcraft-folder-win-s.loupixprofile",
-        "sha256": "35d1a7c13db2504fa0f0cbdb7a5c05f75917ca5190558e29d7f094cf667a5a6e",
-        "size": 226587
+        "fileName": "artcraft-folder-win-lin-mac-s.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/artcraft-folder-win-lin-mac-s/artcraft-folder-win-lin-mac-s.loupixprofile",
+        "sha256": "6394e0cf338b7670a9bee4a75358846db83189dacb71fb386f0c38b91227c1c6",
+        "size": 46461
       }
     },
     {
       "id": "browsing-win-lin-mac",
       "name": "Browsing",
-      "description": "Multiple touch pages filled with handy links to the most common websites. Left dials: media volume, playback and device brightness. Right dials: zoom, close/reopen, scroll, and cycle through browser tabs.",
+      "description": "Multiple touch pages filled with handy links to the most common websites that use a curated set of icons. Left dials: media volume, playback and device brightness. Right dials: zoom, close/reopen, scroll, and cycle through browser tabs. It works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.4",
-      "updatedAt": "2026-11-21T00:01:06+01:00",
+      "version": "1.0.5",
+      "updatedAt": "2026-11-30T22:46:23+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "browser",
@@ -691,16 +676,19 @@
       "commands": [
         "Audio.MuteToggle",
         "Audio.Volume",
+        "System.BrightnessDown",
+        "System.BrightnessUp",
         "System.DeviceToggle",
         "System.KeyCombination",
         "System.LaunchApp",
+        "System.MouseScroll",
         "System.OpenUrl",
         "System.ToggleWindow"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.61.0",
+      "appVersion": "1.69.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/browsing-win-lin-mac/preview.png",
       "screenshots": [
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/browsing-win-lin-mac/screenshots/buttons-page-2.png",
@@ -710,17 +698,17 @@
       "package": {
         "fileName": "browsing-win-lin-mac.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/browsing-win-lin-mac/browsing-win-lin-mac.loupixprofile",
-        "sha256": "fd75e25c1dda2e06be4b2d01bd4a94b97f419d418a96f97d7a6933a1ccae67cb",
-        "size": 360019
+        "sha256": "57fcf2d2bf22b3f2ea890addc16433749c9b45165a55ddbcf2b5bf2e3b48ce02",
+        "size": 360222
       }
     },
     {
       "id": "browsing-win-lin-mac-s",
       "name": "Browsing",
-      "description": "Multiple touch pages filled with handy links to the most common websites. Top dial: mouse scroll and close tabs. Bottom dial: cycle through and reopen tabs.",
+      "description": "Multiple touch pages filled with handy links to the most common websites that use a curated set of icons. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). It works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.4",
-      "updatedAt": "2026-11-21T00:01:06+01:00",
+      "version": "1.0.5",
+      "updatedAt": "2026-11-30T22:46:23+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "browser",
@@ -747,15 +735,23 @@
         "rotaryButtons": 2,
         "hasSideStrips": false
       },
-      "requiredPlugins": [],
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.20.0"
+        }
+      ],
       "commands": [
+        "Audio.Volume",
         "System.KeyCombination",
+        "System.MouseScroll",
         "System.OpenUrl"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.61.0",
+      "appVersion": "1.69.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/browsing-win-lin-mac-s/preview.png",
       "screenshots": [
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/browsing-win-lin-mac-s/screenshots/buttons-page-2.png",
@@ -765,17 +761,17 @@
       "package": {
         "fileName": "browsing-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/browsing-win-lin-mac-s/browsing-win-lin-mac-s.loupixprofile",
-        "sha256": "d13fcddc36c6d32128d11c400e5d6a10caa34e157bcb8f70148e82793cf025ed",
-        "size": 447891
+        "sha256": "91ea128bdf3bbcb2a5a116157b01ebfdb8ee41d19b5ad009f3df0fd60dab1b8b",
+        "size": 449173
       }
     },
     {
-      "id": "calcpad-lin",
+      "id": "calcpad-win-lin-mac",
       "name": "CalcPad",
-      "description": "Turn your device into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. Press the calculator symbol to launch your calculator. It works with GNOME, KDE, Xfce, Cinnamon and minimal. For Wayland and X11.",
+      "description": "Turn your device into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. Launch your calculator by tapping the calc icon. 100% cross-platform: it uses a combination of macros and shell commands to launch the calculator whether you are on Windows, macOS or Linux. Windows users: works on W10/W11 and runs a single instance of the calculator, which is otherwise no longer natively supported. Linux users: works on GNOME, KDE, Xfce, Cinnamon and minimal, on Wayland and X11.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-19T17:01:57Z",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-30T22:46:28+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "calculator",
@@ -790,6 +786,8 @@
         "xfce"
       ],
       "platforms": [
+        "Windows",
+        "macOS",
         "Linux"
       ],
       "kind": "Workspace",
@@ -803,126 +801,35 @@
       "requiredPlugins": [],
       "commands": [
         "System.KeyCombination",
+        "System.Macro",
+        "System.Shell",
+        "open -a Calculator",
         "sh -c 'for c in gnome-calculator kcalc xfce4-calculator xcalc; do if command -v $c >/dev/null; then case $c in gnome-calculator) t=gnome-calculato; w=Calculator;; xfce4-calculator) t=xfce4-calculato; w=Calculator;; kcalc) t=kcalc; w=KCalc;; *) t=$c; w=xcalc;; esac; if pgrep -x $t >/dev/null; then if [ $c = gnome-calculator ]; then busctl --user call org.gnome.Shell /de/lucaswerkmeister/ActivateWindowByTitle de.lucaswerkmeister.ActivateWindowByTitle activateBySubstring s Calculator 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; if command -v wmctrl >/dev/null; then wmctrl -a $w 2>/dev/null; if [ $? -eq 0 ]; then exit 0; fi; fi; exec $c; else exec $c; fi; fi; done'"
       ],
-      "macros": [],
+      "macros": [
+        "Launch CalcPad"
+      ],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-lin/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-win-lin-mac/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-lin/screenshots/device-page-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-win-lin-mac/screenshots/device-page-1.png"
       ],
       "package": {
-        "fileName": "calcpad-lin.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-lin/calcpad-lin.loupixprofile",
-        "sha256": "ad1f8babcad33cddecad3da38750398f87d7a39e8c261f4474e4e46d70aa06fe",
-        "size": 4424
-      }
-    },
-    {
-      "id": "calcpad-mac",
-      "name": "CalcPad",
-      "description": "Turn your device into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. Press the calculator symbol to launch your calculator.",
-      "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-19T17:01:57Z",
-      "license": "CC-BY-4.0",
-      "tags": [
-        "calculator",
-        "math",
-        "calc",
-        "numpad",
-        "num",
-        "pad"
-      ],
-      "platforms": [
-        "macOS"
-      ],
-      "kind": "Workspace",
-      "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
-        "touchButtons": 14,
-        "rotaryButtons": 6,
-        "hasSideStrips": true
-      },
-      "requiredPlugins": [],
-      "commands": [
-        "System.KeyCombination",
-        "open -a Calculator"
-      ],
-      "macros": [],
-      "formatVersion": 1,
-      "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-mac/preview.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-mac/screenshots/device-page-1.png"
-      ],
-      "package": {
-        "fileName": "calcpad-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-mac/calcpad-mac.loupixprofile",
-        "sha256": "37607379e1e9fad12d511e7f8eaa2bb805a58a25960a9a42cae0a749bb2ff45b",
-        "size": 3813
-      }
-    },
-    {
-      "id": "calcpad-win",
-      "name": "CalcPad",
-      "description": "Turn your device into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. Press the calculator symbol to launch your calculator. It launches a single instance of the app via a small shell command, as Microsoft stopped supporting this natively.",
-      "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-19T17:01:57Z",
-      "license": "CC-BY-4.0",
-      "tags": [
-        "calculator",
-        "math",
-        "calc",
-        "numpad",
-        "num",
-        "pad",
-        "windows10",
-        "windows11"
-      ],
-      "platforms": [
-        "Windows"
-      ],
-      "kind": "Workspace",
-      "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
-        "touchButtons": 14,
-        "rotaryButtons": 6,
-        "hasSideStrips": true
-      },
-      "requiredPlugins": [],
-      "commands": [
-        "System.KeyCombination",
-        "powershell -NoProfile -Command \"$p=Get-Process -Name ApplicationFrameHost -EA SilentlyContinue | ? {$_.MainWindowTitle -like 'Calculator*'} | Select-Object -First 1; if"
-      ],
-      "macros": [],
-      "formatVersion": 1,
-      "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-win/preview.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-win/screenshots/device-page-1.png"
-      ],
-      "package": {
-        "fileName": "calcpad-win.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-win/calcpad-win.loupixprofile",
-        "sha256": "71a28cf25ed4d407f15352531d4ea4e1786f59c13994d64fae8f9b3389276262",
-        "size": 4185
+        "fileName": "calcpad-win-lin-mac.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-win-lin-mac/calcpad-win-lin-mac.loupixprofile",
+        "sha256": "1a007b3d837b64c7a24d5606b364a4c2c74bf708847512e8d0545e0c8cc0c7a5",
+        "size": 5277
       }
     },
     {
       "id": "calcpad-win-lin-mac-s",
       "name": "CalcPad",
-      "description": "Turn your Live S into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. When using a calculator, push the top dial for totals and bottom dial to reset.",
+      "description": "Turn your Live S into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. When using a calculator, push the top dial for totals and bottom dial to reset. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). It works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-19T16:42:30Z",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-30T22:46:28+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "calculator",
@@ -952,7 +859,7 @@
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
+      "appVersion": "1.69.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-win-lin-mac-s/preview.png",
       "screenshots": [
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-win-lin-mac-s/screenshots/device-page-1.png"
@@ -960,8 +867,8 @@
       "package": {
         "fileName": "calcpad-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/calcpad-win-lin-mac-s/calcpad-win-lin-mac-s.loupixprofile",
-        "sha256": "88515f9864d0785bbdd613c26549d70f6499bb41d7c9d3da758d1974fc9793c0",
-        "size": 2861
+        "sha256": "a3788d1419007dd12f590913be33de8979c9f979659a6c426547ea3c65153fbc",
+        "size": 3456
       }
     },
     {
@@ -1056,72 +963,12 @@
       }
     },
     {
-      "id": "digikam-mac",
+      "id": "digikam-win-lin-mac",
       "name": "digiKam",
-      "description": "Rate, flag, delete, rotate, select and switch views. All using dials and buttons. Control the system volume with your top left dial for video reviewing, too.",
+      "description": "Rate, flag, delete, rotate, select and switch views. All using dials and buttons. Top left dial controls system volume, useful for video reviewing. It works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-19T17:11:38+01:00",
-      "license": "CC-BY-4.0",
-      "tags": [
-        "digikam",
-        "dam",
-        "graphic",
-        "editing",
-        "pictures",
-        "images",
-        "photo",
-        "exif",
-        "metadata"
-      ],
-      "platforms": [
-        "macOS"
-      ],
-      "kind": "Workspace",
-      "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
-        "touchButtons": 14,
-        "rotaryButtons": 6,
-        "hasSideStrips": true
-      },
-      "requiredPlugins": [
-        {
-          "id": "audio",
-          "name": "Audio",
-          "version": "1.19.0"
-        }
-      ],
-      "commands": [
-        "Audio.MuteToggle",
-        "Audio.Volume",
-        "System.DeviceToggle",
-        "System.KeyCombination",
-        "System.LaunchApp",
-        "System.ToggleWindow"
-      ],
-      "macros": [],
-      "formatVersion": 1,
-      "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-mac/preview.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-mac/screenshots/device-page-1.png"
-      ],
-      "package": {
-        "fileName": "digikam-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-mac/digikam-mac.loupixprofile",
-        "sha256": "8f2caf37fcc1488f3b4a1b73f12405f198586394c3ac8873c939728f2b0905ad",
-        "size": 10060
-      }
-    },
-    {
-      "id": "digikam-win-lin",
-      "name": "digiKam",
-      "description": "Rate, flag, delete, rotate, select and switch views. All using dials and buttons. Control the system volume with your top left dial for video reviewing, too.",
-      "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-19T17:11:38+01:00",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-30T22:46:32+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "digikam",
@@ -1136,6 +983,7 @@
       ],
       "platforms": [
         "Windows",
+        "macOS",
         "Linux"
       ],
       "kind": "Workspace",
@@ -1150,39 +998,110 @@
         {
           "id": "audio",
           "name": "Audio",
-          "version": "1.19.0"
+          "version": "1.20.0"
         }
       ],
       "commands": [
         "Audio.MuteToggle",
         "Audio.Volume",
+        "System.BrightnessDown",
+        "System.BrightnessUp",
         "System.DeviceToggle",
         "System.KeyCombination",
         "System.LaunchApp",
+        "System.MouseScroll",
         "System.ToggleWindow"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin/screenshots/device-page-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac/screenshots/device-page-1.png"
       ],
       "package": {
-        "fileName": "digikam-win-lin.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin/digikam-win-lin.loupixprofile",
-        "sha256": "f41037ccaa190b58e1836e2c80168aa85e3cbc25146cf4f96d66cc256513f392",
-        "size": 10069
+        "fileName": "digikam-win-lin-mac.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac/digikam-win-lin-mac.loupixprofile",
+        "sha256": "e6b9dc30d39415aae4abef7fddcee047268bbf2b3e93aa6c9432d0b7c8564c93",
+        "size": 10106
+      }
+    },
+    {
+      "id": "digikam-win-lin-mac-s",
+      "name": "digiKam",
+      "description": "Rate, flag, delete, rotate, select and switch views. All using dials and buttons. Top left dial controls system volume, useful for video reviewing. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). It works on any OS.",
+      "author": "Rand0mB0y",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-30T22:46:32+01:00",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "digikam",
+        "dam",
+        "graphic",
+        "editing",
+        "pictures",
+        "images",
+        "photo",
+        "exif",
+        "metadata"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "kind": "Workspace",
+      "device": {
+        "slug": "loupedeck-live-s",
+        "name": "Loupedeck Live S",
+        "touchButtons": 15,
+        "rotaryButtons": 2,
+        "hasSideStrips": false
+      },
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.20.0"
+        }
+      ],
+      "commands": [
+        "Audio.MuteToggle",
+        "Audio.Volume",
+        "System.BrightnessDown",
+        "System.BrightnessUp",
+        "System.DeviceToggle",
+        "System.KeyCombination",
+        "System.LaunchApp",
+        "System.MouseScroll",
+        "System.NextRotaryPage",
+        "System.ToggleWindow"
+      ],
+      "macros": [],
+      "formatVersion": 1,
+      "configSchemaVersion": 13,
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/preview.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/screenshots/buttons-page1-dial2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/screenshots/device-page1-dial1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/screenshots/device-page1-dial2.png"
+      ],
+      "package": {
+        "fileName": "digikam-win-lin-mac-s.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/digikam-win-lin-mac-s.loupixprofile",
+        "sha256": "7bbf33c538c94e870653f005ba2007868a2743e66bad691caaf8e7d72eadf3dc",
+        "size": 11836
       }
     },
     {
       "id": "obs-win-lin-mac",
       "name": "OBS",
-      "description": "Enable recording/streaming, switch scenes, launch clips, mute/unmute sources and control volumes. All at your finger tips in a single stylish page.",
+      "description": "Enable recording/streaming, switch scenes, launch clips, mute/unmute sources and control volumes. All at your finger tips in a single stylish page. 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-19T17:11:43+01:00",
+      "version": "1.0.2",
+      "updatedAt": "2026-11-30T22:46:37+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "obs",
@@ -1212,7 +1131,7 @@
         {
           "id": "audio",
           "name": "Audio",
-          "version": "1.19.0"
+          "version": "1.20.0"
         },
         {
           "id": "audio.volume-bars",
@@ -1221,12 +1140,14 @@
         {
           "id": "obs",
           "name": "OBS Studio",
-          "version": "1.6.0"
+          "version": "1.7.0"
         }
       ],
       "commands": [
         "Audio.MuteToggle",
         "Audio.Volume",
+        "System.BrightnessDown",
+        "System.BrightnessUp",
         "System.DeviceToggle",
         "System.KeyCombination",
         "System.LaunchApp",
@@ -1239,7 +1160,7 @@
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
+      "appVersion": "1.69.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac/preview.png",
       "screenshots": [
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac/screenshots/buttons-page-1-toggled-1.png",
@@ -1249,88 +1170,32 @@
       "package": {
         "fileName": "obs-win-lin-mac.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac/obs-win-lin-mac.loupixprofile",
-        "sha256": "4a0c4949be1db7c39c0d5c3dccd610f4a130c0c5fb5b1bdbf61ae08d0ba03a5c",
-        "size": 12382
+        "sha256": "173a75973850730b521125f1e0d929413503dcfe0e3fb859a28d7a365c77ef43",
+        "size": 12739
       }
     },
     {
-      "id": "photoshop-photocraft-mac",
-      "name": "Photoshop / PhotoCraft",
-      "description": "Increase brush sizes, pick your tools and have your modifiers at hand. Combine this Workspace with a Wacom tablet and you will hardly have to reach for your keyboard and mouse again.",
+      "id": "obs-win-lin-mac-s",
+      "name": "OBS",
+      "description": "Enable recording/streaming, switch scenes, launch clips, mute/unmute sources and control volumes. All at your finger tips in a single stylish page. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
       "version": "1.0.2",
-      "updatedAt": "2026-11-19T17:11:51+01:00",
+      "updatedAt": "2026-11-30T22:46:37+01:00",
       "license": "CC-BY-4.0",
       "tags": [
-        "photoshop",
-        "photocraft",
-        "adobe",
-        "artcraft",
-        "graphics",
-        "editing",
-        "pictures",
-        "images",
-        "design",
-        "photos"
+        "obs",
+        "video",
+        "recording",
+        "streaming",
+        "live",
+        "camera",
+        "twitch",
+        "youtube",
+        "switching"
       ],
       "platforms": [
-        "macOS"
-      ],
-      "kind": "Workspace",
-      "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
-        "touchButtons": 14,
-        "rotaryButtons": 6,
-        "hasSideStrips": true
-      },
-      "requiredPlugins": [],
-      "commands": [
-        "System.KeyCombination",
-        "System.Macro"
-      ],
-      "macros": [
-        "Modifier Alt",
-        "Modifier Shift",
-        "Modifier Win"
-      ],
-      "formatVersion": 1,
-      "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-mac/preview.png",
-      "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-mac/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-mac/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-mac/screenshots/device-page-2.png"
-      ],
-      "package": {
-        "fileName": "photoshop-photocraft-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-mac/photoshop-photocraft-mac.loupixprofile",
-        "sha256": "1c20f0ed6a7eb55f8b9e452383d39a4de7b301f702a7dae55d75379ba4acbede",
-        "size": 8522
-      }
-    },
-    {
-      "id": "photoshop-photocraft-mac-s",
-      "name": "Photoshop / PhotoCraft",
-      "description": "Pick your tools and have your modifiers at hand. Combine this Workspace with a Wacom tablet and you will hardly have to reach for your keyboard and mouse again. Top dial: zoom. Bottom dial: brush size.",
-      "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-20T09:49:00+01:00",
-      "license": "CC-BY-4.0",
-      "tags": [
-        "photoshop",
-        "photocraft",
-        "adobe",
-        "artcraft",
-        "graphics",
-        "editing",
-        "pictures",
-        "images",
-        "design",
-        "photos"
-      ],
-      "platforms": [
+        "Windows",
+        "Linux",
         "macOS"
       ],
       "kind": "Workspace",
@@ -1341,40 +1206,63 @@
         "rotaryButtons": 2,
         "hasSideStrips": false
       },
-      "requiredPlugins": [],
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.20.0"
+        },
+        {
+          "id": "audio.volume-bars",
+          "name": "audio.volume-bars"
+        },
+        {
+          "id": "obs",
+          "name": "OBS Studio",
+          "version": "1.7.0"
+        }
+      ],
       "commands": [
+        "Audio.MuteToggle",
+        "Audio.Volume",
+        "System.DeviceToggle",
         "System.KeyCombination",
-        "System.Macro"
+        "System.LaunchApp",
+        "System.NextPage",
+        "System.NextRotaryPage",
+        "System.ObsPauseRecord",
+        "System.ObsSetScene",
+        "System.ObsToggleInputMute",
+        "System.ObsToggleRecord",
+        "System.ObsToggleStream",
+        "System.ObsVirtualCam",
+        "System.PreviousPage",
+        "System.ToggleWindow"
       ],
-      "macros": [
-        "Modifier Alt",
-        "Modifier Control",
-        "Modifier Shift",
-        "Modifier Win"
-      ],
+      "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-mac-s/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-mac-s/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-mac-s/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-mac-s/screenshots/device-page-2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/screenshots/buttons-page-1-toggled-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/screenshots/device-page-1-toggled-0.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/screenshots/device-page-1-toggled-1.png"
       ],
       "package": {
-        "fileName": "photoshop-photocraft-mac-s.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-mac-s/photoshop-photocraft-mac-s.loupixprofile",
-        "sha256": "4e7feef0b939515e9944e9ebb73d1edfc856640fdb5477a2a1e88ba48dd5e12c",
-        "size": 6827
+        "fileName": "obs-win-lin-mac-s.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/obs-win-lin-mac-s.loupixprofile",
+        "sha256": "b948395c065b2c62eb063cd39ede7d1d1b86bee95e48e1075b2fbb4e61698386",
+        "size": 14509
       }
     },
     {
-      "id": "photoshop-photocraft-win-lin",
+      "id": "photoshop-photocraft-win-lin-mac",
       "name": "Photoshop / PhotoCraft",
-      "description": "Increase brush sizes, pick your tools and have your modifiers at hand. Combine this Workspace with a Wacom tablet and you will hardly have to reach for your keyboard and mouse again.",
+      "description": "Zoom in/out, control brush sizes/styles, pick your tools and have your modifiers at hand. Combine this Workspace with a Wacom tablet and you will hardly have to reach for your keyboard and mouse again. 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-19T17:11:51+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-11-30T22:46:46+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "photoshop",
@@ -1390,7 +1278,8 @@
       ],
       "platforms": [
         "Windows",
-        "Linux"
+        "Linux",
+        "macOS"
       ],
       "kind": "Workspace",
       "device": {
@@ -1412,27 +1301,27 @@
       ],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin/screenshots/device-page-2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac/screenshots/buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac/screenshots/device-page-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac/screenshots/device-page-2.png"
       ],
       "package": {
-        "fileName": "photoshop-photocraft-win-lin.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin/photoshop-photocraft-win-lin.loupixprofile",
-        "sha256": "6fc26d5566f369e6b8ccb05b008bd23051fe650a2fc9e2568188cefa480ba11e",
-        "size": 8375
+        "fileName": "photoshop-photocraft-win-lin-mac.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac/photoshop-photocraft-win-lin-mac.loupixprofile",
+        "sha256": "194b481a037c2a039250bd3b896cf5a384df446347254efdaf281ec02772e404",
+        "size": 8701
       }
     },
     {
-      "id": "photoshop-photocraft-win-lin-s",
+      "id": "photoshop-photocraft-win-lin-mac-s",
       "name": "Photoshop / PhotoCraft",
-      "description": "Pick your tools and have your modifiers at hand. Combine this Workspace with a Wacom tablet and you will hardly have to reach for your keyboard and mouse again. Top dial: zoom. Bottom dial: brush size.",
+      "description": "Zoom in/out, control brush sizes/styles, pick your tools and have your modifiers at hand. Combine this Workspace with a Wacom tablet and you will hardly have to reach for your keyboard and mouse again. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-20T09:49:00+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-11-30T22:46:46+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "photoshop",
@@ -1448,7 +1337,8 @@
       ],
       "platforms": [
         "Windows",
-        "Linux"
+        "Linux",
+        "macOS"
       ],
       "kind": "Workspace",
       "device": {
@@ -1470,35 +1360,177 @@
       ],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.60.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-s/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-s/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-s/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-s/screenshots/device-page-2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/screenshots/buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/screenshots/device-page-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/screenshots/device-page-2.png"
       ],
       "package": {
-        "fileName": "photoshop-photocraft-win-lin-s.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-s/photoshop-photocraft-win-lin-s.loupixprofile",
-        "sha256": "dc42b520d51c59598dbac66a80f802ab02f0a606847de962d350bbfa13f77de3",
-        "size": 6481
+        "fileName": "photoshop-photocraft-win-lin-mac-s.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/photoshop-photocraft-win-lin-mac-s.loupixprofile",
+        "sha256": "b0cbce3c3e031638f095938b8ea644fc225db13201d83a046999648055c237ef",
+        "size": 7701
       }
     },
     {
-      "id": "protools-soundcraft-mac",
-      "name": "Pro Tools / SoundCraft",
-      "description": "Scroll, scrub and zoom with ease using dials. Plus quick action buttons at your finger tips. Compatible with Pro Tools and SoundCraft DAWs.",
+      "id": "premiere-filmcraft-win-lin-mac",
+      "name": "Premiere / FilmCraft",
+      "description": "Zoom in/out, scroll the timeline, control system volume, add markers, pick your tools, export and more; all using touch buttons and dials. 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
       "author": "Rand0mB0y",
       "version": "1.0.0",
-      "updatedAt": "2026-11-14T14:01:03Z",
+      "updatedAt": "2026-11-30T22:46:50+01:00",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "premiere",
+        "filmcraft",
+        "adobe",
+        "artcraft",
+        "video",
+        "editing",
+        "clip",
+        "movie",
+        "film",
+        "short"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "kind": "Workspace",
+      "device": {
+        "slug": "loupedeck-live",
+        "name": "Loupedeck Live",
+        "touchButtons": 14,
+        "rotaryButtons": 6,
+        "hasSideStrips": true
+      },
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.20.0"
+        }
+      ],
+      "commands": [
+        "Audio.MuteToggle",
+        "Audio.Volume",
+        "System.KeyCombination",
+        "System.KeySequence",
+        "System.Macro",
+        "System.MouseCombo",
+        "System.MouseScroll"
+      ],
+      "macros": [
+        "Premiere - Copy",
+        "Premiere - Paste"
+      ],
+      "formatVersion": 1,
+      "configSchemaVersion": 13,
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac/preview.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac/screenshots/buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac/screenshots/device-page-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac/screenshots/device-page-2.png"
+      ],
+      "package": {
+        "fileName": "premiere-filmcraft-win-lin-mac.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac/premiere-filmcraft-win-lin-mac.loupixprofile",
+        "sha256": "39513357f6a9817bc5a5cb913983280f9b70d803a63c37c2cfcbd07b2e6ecc2c",
+        "size": 9019
+      }
+    },
+    {
+      "id": "premiere-filmcraft-win-lin-mac-s",
+      "name": "Premiere / FilmCraft",
+      "description": "Zoom in/out, scroll the timeline, control system volume, add markers, pick your tools, export and more; all using touch buttons and dials. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
+      "author": "Rand0mB0y",
+      "version": "1.0.0",
+      "updatedAt": "2026-11-30T22:46:50+01:00",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "premiere",
+        "filmcraft",
+        "adobe",
+        "artcraft",
+        "video",
+        "editing",
+        "clip",
+        "movie",
+        "film",
+        "short"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "kind": "Workspace",
+      "device": {
+        "slug": "loupedeck-live-s",
+        "name": "Loupedeck Live S",
+        "touchButtons": 15,
+        "rotaryButtons": 2,
+        "hasSideStrips": false
+      },
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.20.0"
+        }
+      ],
+      "commands": [
+        "Audio.Volume",
+        "System.KeyCombination",
+        "System.KeySequence",
+        "System.Macro"
+      ],
+      "macros": [
+        "Modifier Alt",
+        "Modifier Control",
+        "Modifier Shift",
+        "Premiere - Copy",
+        "Premiere - Paste"
+      ],
+      "formatVersion": 1,
+      "configSchemaVersion": 13,
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/preview.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/screenshots/buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/screenshots/device-page-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/screenshots/device-page-2.png"
+      ],
+      "package": {
+        "fileName": "premiere-filmcraft-win-lin-mac-s.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/premiere-filmcraft-win-lin-mac-s.loupixprofile",
+        "sha256": "8584e1950062b55e264f6f71e4a306afb6ca9e27a60702769259d92e858f597f",
+        "size": 8382
+      }
+    },
+    {
+      "id": "protools-soundcraft-win-lin-mac",
+      "name": "Pro Tools / SoundCraft",
+      "description": "Scroll, scrub and zoom using dials allow faster and more precise editing. Plus quick action buttons at your finger tips helps you entering the right zone when tracking your own instrument. 100% cross-platform: works on any OS. Compatible with Pro Tools and SoundCraft DAWs.",
+      "author": "Rand0mB0y",
+      "version": "1.0.1",
+      "updatedAt": "2026-11-30T22:46:54+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "daw",
         "music",
         "protools",
-        "soundcraft"
+        "soundcraft",
+        "production",
+        "score"
       ],
       "platforms": [
+        "Windows",
+        "Linux",
         "macOS"
       ],
       "kind": "Workspace",
@@ -1512,76 +1544,88 @@
       "requiredPlugins": [],
       "commands": [
         "System.KeyCombination",
-        "System.MouseClick"
+        "System.MouseCombo"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.56.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-mac/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-mac/screenshots/device-page-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac/screenshots/device-page-1.png"
       ],
       "package": {
-        "fileName": "protools-soundcraft-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-mac/protools-soundcraft-mac.loupixprofile",
-        "sha256": "4959c74ee7c291e984eb504dfdaef5117c155f888b82c4921c8011ad20917b36",
-        "size": 5532
+        "fileName": "protools-soundcraft-win-lin-mac.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac/protools-soundcraft-win-lin-mac.loupixprofile",
+        "sha256": "f224d48a7e2b1eed8c5af74c943e6b430d2e0954a53713407c2642744f26fd42",
+        "size": 6101
       }
     },
     {
-      "id": "protools-soundcraft-win-lin",
+      "id": "protools-soundcraft-win-lin-mac-s",
       "name": "Pro Tools / SoundCraft",
-      "description": "Scroll, scrub and zoom with ease using dials. Plus quick action buttons at your finger tips. Compatible with Pro Tools and SoundCraft DAWs.",
+      "description": "Scroll, scrub and zoom using dials allow faster and more precise editing. Plus quick action buttons at your finger tips helps you entering the right zone when tracking your own instrument. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS. Compatible with Pro Tools and SoundCraft DAWs.",
       "author": "Rand0mB0y",
-      "version": "1.0.0",
-      "updatedAt": "2026-11-14T14:01:40Z",
+      "version": "1.0.1",
+      "updatedAt": "2026-11-30T22:46:54+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "daw",
         "music",
         "protools",
-        "soundcraft"
+        "soundcraft",
+        "production",
+        "score"
       ],
       "platforms": [
         "Windows",
-        "Linux"
+        "Linux",
+        "macOS"
       ],
       "kind": "Workspace",
       "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
-        "touchButtons": 14,
-        "rotaryButtons": 6,
-        "hasSideStrips": true
+        "slug": "loupedeck-live-s",
+        "name": "Loupedeck Live S",
+        "touchButtons": 15,
+        "rotaryButtons": 2,
+        "hasSideStrips": false
       },
-      "requiredPlugins": [],
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.20.0"
+        }
+      ],
       "commands": [
+        "Audio.Volume",
         "System.KeyCombination",
-        "System.MouseClick"
+        "System.MouseClick",
+        "System.MouseCombo",
+        "System.NextRotaryPage"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.56.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin/screenshots/device-page-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/screenshots/device-page-1.png"
       ],
       "package": {
-        "fileName": "protools-soundcraft-win-lin.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin/protools-soundcraft-win-lin.loupixprofile",
-        "sha256": "e68f7b969cb2f66d1b6fbb08d1e3068429982629bd3f1d85645d336f401cf72f",
-        "size": 5625
+        "fileName": "protools-soundcraft-win-lin-mac-s.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/protools-soundcraft-win-lin-mac-s.loupixprofile",
+        "sha256": "bf651d152002d9e84aee358a98e04bf8b6bcbc891ecb0629892b1719c54935af",
+        "size": 7039
       }
     },
     {
       "id": "selfhosting-win-lin-mac",
       "name": "Self-Hosting",
-      "description": "Access the GUI of most services and dash panels: GetHomepage, Home Assistant, Proxmox VE, TrueNAS, Immich, Jellyfin, AdGuard Home, Dockge, Syncthing, Paperless, unRAID, Nextcloud, Beszel, Norish, etc.",
+      "description": "Access the GUI of most services and dash panels: GetHomepage, Home Assistant, Proxmox VE, TrueNAS, Immich, Jellyfin, AdGuard Home, Dockge, Syncthing, Paperless, unRAID, Nextcloud, Beszel, Norish, etc. Left dials: media volume, playback and device brightness. Right dials: zoom, close/reopen, scroll, and cycle through browser tabs. 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-21T00:01:11+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-11-30T22:46:59+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "selfhosting",
@@ -1625,13 +1669,16 @@
         "System.DeviceToggle",
         "System.KeyCombination",
         "System.LaunchApp",
+        "System.MouseScroll",
+        "System.NextPage",
         "System.OpenUrl",
+        "System.PreviousPage",
         "System.ToggleWindow"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.61.0",
+      "appVersion": "1.69.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/selfhosting-win-lin-mac/preview.png",
       "screenshots": [
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/selfhosting-win-lin-mac/screenshots/buttons-page-2.png",
@@ -1641,17 +1688,17 @@
       "package": {
         "fileName": "selfhosting-win-lin-mac.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/selfhosting-win-lin-mac/selfhosting-win-lin-mac.loupixprofile",
-        "sha256": "758f7bf899de4ec543ae0688e77c961a522668e5a4a28ec96dc697af8c4eb154",
-        "size": 478561
+        "sha256": "7ebce2497b67f1db0173c7e5128f3a9931e3df3694bb3bd39b1f3294a13f773b",
+        "size": 478847
       }
     },
     {
       "id": "selfhosting-win-lin-mac-s",
       "name": "Self-Hosting",
-      "description": "Access the GUI of most services and dash panels: GetHomepage, Home Assistant, Proxmox VE, TrueNAS, Immich, Jellyfin, AdGuard Home, Dockge, Syncthing, Paperless, unRAID, Nextcloud, Beszel, Norish, etc.",
+      "description": "Access the GUI of most services and dash panels: GetHomepage, Home Assistant, Proxmox VE, TrueNAS, Immich, Jellyfin, AdGuard Home, Dockge, Syncthing, Paperless, unRAID, Nextcloud, Beszel, Norish, etc. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-21T00:01:11+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-11-30T22:46:59+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "selfhosting",
@@ -1678,15 +1725,24 @@
         "rotaryButtons": 2,
         "hasSideStrips": false
       },
-      "requiredPlugins": [],
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.20.0"
+        }
+      ],
       "commands": [
+        "Audio.Volume",
         "System.KeyCombination",
+        "System.MouseClick",
+        "System.MouseScroll",
         "System.OpenUrl"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.61.0",
+      "appVersion": "1.69.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/selfhosting-win-lin-mac-s/preview.png",
       "screenshots": [
         "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/selfhosting-win-lin-mac-s/screenshots/buttons-page-2.png",
@@ -1696,8 +1752,8 @@
       "package": {
         "fileName": "selfhosting-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/selfhosting-win-lin-mac-s/selfhosting-win-lin-mac-s.loupixprofile",
-        "sha256": "6369580f34bf214f8412a97966f6beb2099ef7ad4b0378f28705fb2b20659867",
-        "size": 460373
+        "sha256": "a39acf36880699e5fbfa873311d0fc58bf42e90b01051019759720f9bff2a1aa",
+        "size": 461680
       }
     }
   ]
