@@ -1,0 +1,11 @@
+{
+  "$schema": "../../../profile.schema.json",
+  "id": "cubase-win-lin-mac",
+  "name": "Cubase",
+  "description": "Scroll, scrub and zoom using dials to speed up editing sessions. Plus quick action buttons at your finger tips will help you entering the right zone when tracking your own instrument. The first button's page is more intended for recording, page 2 is for editing. 100% cross-platform: works on any OS.",
+  "author": "Rand0mB0y",
+  "version": "1.0.1",
+  "license": "CC-BY-4.0",
+  "tags": [ "daw", "music", "production", "cubase", "steinberg", "editing", "comping", "audio", "tracking" ],
+  "platforms": [ "Windows", "Linux", "macOS" ]
+}
