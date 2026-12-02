@@ -6,8 +6,8 @@
       "name": "360 Creator",
       "description": "A single cross-platform profile to launch and control most software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam, etc. It works with the ArtCraft suite, too. Press an LED button to recall a workstation, keep pressing the same LED button for next WS pages. LED Buttons are color coded according to the SW they control. 100% cross-platform: the 360 Creator profile uses a combination of macros and shell commands to launch and control apps independently from your OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-30T22:46:41+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-02T14:04:53+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "creative",
@@ -206,8 +206,8 @@
       "package": {
         "fileName": "360-creator-win-lin-mac.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/360-creator-win-lin-mac.loupixprofile",
-        "sha256": "585b004d92202e7c4157662a28e468f4f880be835eb2770090f4f0f99a7ecf32",
-        "size": 1500395
+        "sha256": "749a574089c4d2bc534d2dbfdfc593dc50760809cbb15eb1ba7287707367447d",
+        "size": 1500764
       }
     },
     {
@@ -215,8 +215,8 @@
       "name": "360 Creator",
       "description": "A single cross-platform profile to launch and control most software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam, etc. It works with the ArtCraft suite, too. Press an LED button to recall a workstation, keep pressing the same LED button for next WS pages. LED Buttons are color coded according to the SW they control. 100% cross-platform: the 360 Creator profile uses a combination of macros and shell commands to launch and control apps independently from your OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-30T22:46:41+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-02T14:04:53+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "creative",
@@ -423,8 +423,8 @@
       "package": {
         "fileName": "360-creator-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s/360-creator-win-lin-mac-s.loupixprofile",
-        "sha256": "72eb3d4e1188541bc1bea92a9924b03ed400839182185d93a4b8972d2659e477",
-        "size": 1216507
+        "sha256": "df5649fc2bb26e5b3410e69baebeb45a8bf2ce5f313fe7077b48b2fe2af46202",
+        "size": 1217089
       }
     },
     {
@@ -872,21 +872,27 @@
       }
     },
     {
-      "id": "cubase-mac",
+      "id": "cubase-win-lin-mac",
       "name": "Cubase",
-      "description": "Scroll, scrub and zoom with ease using dials. Plus quick action buttons at your finger tips.",
+      "description": "Scroll, scrub and zoom using dials to speed up editing sessions. Plus quick action buttons at your finger tips will help you entering the right zone when tracking your own instrument. The first button's page is more intended for recording, page 2 is for editing. 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.0",
-      "updatedAt": "2026-11-14T13:42:24Z",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-02T14:04:43+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "daw",
         "music",
         "production",
         "cubase",
-        "steinberg"
+        "steinberg",
+        "editing",
+        "comping",
+        "audio",
+        "tracking"
       ],
       "platforms": [
+        "Windows",
+        "Linux",
         "macOS"
       ],
       "kind": "Workspace",
@@ -899,67 +905,88 @@
       },
       "requiredPlugins": [],
       "commands": [
-        "System.KeyCombination"
+        "System.KeyCombination",
+        "System.MouseScroll"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.57.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-mac/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-mac/screenshots/device-page-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac/screenshots/buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac/screenshots/device-page-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac/screenshots/device-page-2.png"
       ],
       "package": {
-        "fileName": "cubase-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-mac/cubase-mac.loupixprofile",
-        "sha256": "c504ee1d8791cb049217c3c075fd9da49314de3611d3758d9a8ffb3841781c77",
-        "size": 5407
+        "fileName": "cubase-win-lin-mac.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac/cubase-win-lin-mac.loupixprofile",
+        "sha256": "d0b2f6ce09f39a55f142cc95febdd615622f2371dece6122a05226bb5b03c49b",
+        "size": 8811
       }
     },
     {
-      "id": "cubase-win-lin",
+      "id": "cubase-win-lin-mac-s",
       "name": "Cubase",
-      "description": "Scroll, scrub and zoom with ease using dials. Plus quick action buttons at your finger tips.",
+      "description": "Scroll, scrub and zoom using dials to speed up editing sessions. Plus quick action buttons at your finger tips will help you entering the right zone when tracking your own instrument. The first button's page is more intended for recording, page 2 is for editing. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.0",
-      "updatedAt": "2026-11-14T13:42:24Z",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-02T14:04:43+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "daw",
         "music",
         "production",
         "cubase",
-        "steinberg"
+        "steinberg",
+        "editing",
+        "comping",
+        "audio",
+        "tracking"
       ],
       "platforms": [
         "Windows",
-        "Linux"
+        "Linux",
+        "macOS"
       ],
       "kind": "Workspace",
       "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
-        "touchButtons": 14,
-        "rotaryButtons": 6,
-        "hasSideStrips": true
+        "slug": "loupedeck-live-s",
+        "name": "Loupedeck Live S",
+        "touchButtons": 15,
+        "rotaryButtons": 2,
+        "hasSideStrips": false
       },
-      "requiredPlugins": [],
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.20.0"
+        }
+      ],
       "commands": [
-        "System.KeyCombination"
+        "Audio.Volume",
+        "System.KeyCombination",
+        "System.MouseClick",
+        "System.MouseScroll",
+        "System.NextPage",
+        "System.NextRotaryPage"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.57.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin/preview.png",
+      "appVersion": "1.69.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin/screenshots/device-page-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/screenshots/buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/screenshots/device-page-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/screenshots/device-page-2.png"
       ],
       "package": {
-        "fileName": "cubase-win-lin.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin/cubase-win-lin.loupixprofile",
-        "sha256": "7024810ffabbd78bc5d48e56f21067e73bf4875af6c5ad6729d8893969feb54c",
-        "size": 19611
+        "fileName": "cubase-win-lin-mac-s.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/cubase-win-lin-mac-s.loupixprofile",
+        "sha256": "bb1e031e8b575ef324b62e612fa2b5629cbf3b2b0e25fea6288975806ec9abd6",
+        "size": 9433
       }
     },
     {
@@ -1517,8 +1544,8 @@
       "name": "Pro Tools / SoundCraft",
       "description": "Scroll, scrub and zoom using dials allow faster and more precise editing. Plus quick action buttons at your finger tips helps you entering the right zone when tracking your own instrument. 100% cross-platform: works on any OS. Compatible with Pro Tools and SoundCraft DAWs.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-30T22:46:54+01:00",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-02T14:04:48+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "daw",
@@ -1557,8 +1584,8 @@
       "package": {
         "fileName": "protools-soundcraft-win-lin-mac.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac/protools-soundcraft-win-lin-mac.loupixprofile",
-        "sha256": "f224d48a7e2b1eed8c5af74c943e6b430d2e0954a53713407c2642744f26fd42",
-        "size": 6101
+        "sha256": "0b9f35bae70b366e907565b4a26b090e8223286bfe3cd2fad1b3b885539de8bf",
+        "size": 6439
       }
     },
     {
@@ -1566,8 +1593,8 @@
       "name": "Pro Tools / SoundCraft",
       "description": "Scroll, scrub and zoom using dials allow faster and more precise editing. Plus quick action buttons at your finger tips helps you entering the right zone when tracking your own instrument. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS. Compatible with Pro Tools and SoundCraft DAWs.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-11-30T22:46:54+01:00",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-02T14:04:48+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "daw",
@@ -1602,6 +1629,7 @@
         "System.KeyCombination",
         "System.MouseClick",
         "System.MouseCombo",
+        "System.MouseScroll",
         "System.NextRotaryPage"
       ],
       "macros": [],
@@ -1610,13 +1638,15 @@
       "appVersion": "1.69.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/screenshots/device-page-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/screenshots/buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/screenshots/device-page-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/screenshots/device-page-2.png"
       ],
       "package": {
         "fileName": "protools-soundcraft-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/protools-soundcraft-win-lin-mac-s.loupixprofile",
-        "sha256": "bf651d152002d9e84aee358a98e04bf8b6bcbc891ecb0629892b1719c54935af",
-        "size": 7039
+        "sha256": "f7be903c90188a7e341282ff35b56fa0df888a9fe7bc507a789722c83e806301",
+        "size": 7589
       }
     },
     {
