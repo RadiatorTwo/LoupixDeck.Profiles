@@ -7,7 +7,7 @@
       "description": "A single cross-platform profile to launch and control most software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam, etc. It works with the ArtCraft suite, too. Press an LED button to recall a workstation, keep pressing the same LED button for next WS pages. LED Buttons are color coded according to the SW they control. Macros and shell commands launch and control the apps on every OS. A Loupedeck CT uses the same pages; the README maps its extra keys.",
       "author": "Rand0mB0y",
       "version": "1.0.4",
-      "updatedAt": "2026-12-03T12:08:23+01:00",
+      "updatedAt": "2026-12-03T19:01:24+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "creative",
@@ -216,7 +216,7 @@
       "description": "A single cross-platform profile to launch and control most software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam, etc. It works with the ArtCraft suite, too. Press an LED button to recall a workstation, keep pressing the same LED button for next WS pages. LED Buttons are color coded according to the SW they control. 100% cross-platform: the 360 Creator profile uses a combination of macros and shell commands to launch and control apps independently from your OS.",
       "author": "Rand0mB0y",
       "version": "1.0.3",
-      "updatedAt": "2026-12-02T14:04:53+01:00",
+      "updatedAt": "2026-12-03T19:01:24+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "creative",
