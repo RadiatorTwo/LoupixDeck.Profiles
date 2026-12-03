@@ -1,10 +1,25 @@
+<div align="center">
+
 # The "*360 Creator*" profile
 
-## At a glance
+</div>
+</br>
 
-> A single cross-platform profile to launch and control most software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam, etc. It works with the ArtCraft suite, too. Press an LED button to recall a workstation, keep pressing the same LED button for next WS pages. LED Buttons are color coded according to the SW they control. Macros and shell commands launch and control the apps on every OS. A Loupedeck CT uses the same pages; the README maps its extra keys.
+_A single cross-platform profile to launch and control most software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam, etc. It works with the ArtCraft suite, too. Press an LED button to recall a workstation, keep pressing the same LED button for next WS pages. LED Buttons are color coded according to the SW they control. Macros and shell commands launch and control the apps on every OS. A Loupedeck CT uses the same pages; the README maps its extra keys._
+
+</br>
+
+---
+
+</br>
+
+
+<div align="center">
 
 ## A versatile profile
+
+</div>
+
 
 If you are wondering about the profile name, in Italian being a "*360 degree artist*" means to be an all-round creative person, and I've always liked that expression. So the "*360 Creator*" profile has the ambition to be a sole versatile profile that covers most creative duties thanks to its multiple workstations.
 
@@ -26,7 +41,14 @@ And some workstations for every day tasks and productivity:
 Every workstation is interconnected within the 360 Creator profile, and each workstation's background is color coded to the software it controls (e.g. blue for Photoshop, violet for Premiere).
 
 ---
+
+</br>
+<div align="center">
+
 ## Using the *360 Creator* profile
+
+</div>
+
 
 ### How to recall a workstation
 
@@ -34,29 +56,7 @@ You have two ways to recall a workstation:
 1. **Launch an app from the home workstation**. Then a combination of macros and small scripts will open the correct software according to your OS (if the software is already running, then the script will focus or maximize its window instead of opening a second session). Immediately after, the appropriate workstation will automatically open on your device.
 2. **Use the LED buttons**. Each LED button correspond to a workstation and its color coded to the software it controls (e.g. violet for Premiere). Press the LED button once to open a workstation, then keep pressing the same LED button to go to the next workspace touch/dial page.
 
----
-
-## Hardware support
-
-### Most devices share the same profile, the *Live S* doesn't
-
-The **Loupedeck CT,**  **Loupedeck Live** and **Razer Stream Controller** share identical hardware layout (apart from the bottom "extra" half of the CT). For this reason, their profile has been combined into a single `.loupixprofile` file. 
-The **Loupedeck Live S**, instead, requires a [tailored profile](https://github.com/RadiatorTwo/LoupixDeck.Profiles/tree/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s) due to its different hardware shape.
-
-### Device differences
-
-The Loupedeck CT, Loupedeck Live and Razer Stream Controller share 8 LED buttons. On a CT they are numbered 1 to 8, while Live and Stream Controller start with home (or zero) then 1 to 7. Pressing each button opens the workstation listed in the table below, while any next press to the same LED button shows the next workstation page.
-
-| **Loupedeck CT** | **Loupedeck Live/Razer Stream Controller** | **Workstation**                |
-| ---------------- | ------------------------------------------ | ------------------------------ |
-| LED Nr: **1**    | LED Nr: **0** (or **Home**)                | **Home**                       |
-| LED Nr: **2**    | LED Nr: **1**                              | **Browsing**                   |
-| LED Nr: **3**    | LED Nr: **2**                              | **digiKam**                    |
-| LED Nr: **4**    | LED Nr: **3**                              | **Photoshop** / **PhotoCraft** |
-| LED Nr: **5**    | LED Nr: **4**                              | **Premiere** / **FilmCraft**   |
-| LED Nr: **6**    | LED Nr: **5**                              | **OBS**                        |
-| LED Nr: **7**    | LED Nr: **6**                              | **Pro Tools** / **SoundCraft** |
-| LED Nr: **8**    | LED Nr: **7**                              | **CalcPad**                    |
+</br>
 
 ### Loupedeck CT extra keys
 
@@ -79,10 +79,46 @@ Leave both Fn keys empty. They are spare. Give one a command only when you want 
 
 The centre wheel is not used. The six side dials are already set, including brightness on the left strip.
 
+---
+
+</br>
+<div align="center">
+
+## Hardware support
+
+</div>
+
+
+### Most devices share the same profile, the *Live S* doesn't
+
+The **Loupedeck CT,**  **Loupedeck Live** and **Razer Stream Controller** share identical hardware layout (apart from the bottom "extra" half of the CT). For this reason, their profile has been combined into a single `.loupixprofile` file. 
+The **Loupedeck Live S**, instead, requires a [tailored profile](https://github.com/RadiatorTwo/LoupixDeck.Profiles/tree/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s) due to its different hardware shape.
+
+### Device differences
+
+The Loupedeck CT, Loupedeck Live and Razer Stream Controller share 8 LED buttons. On a CT they are numbered 1 to 8, while Live and Stream Controller start with home (or zero) then 1 to 7. Pressing each button opens the workstation listed in the table below, while any next press to the same LED button shows the next workstation page.
+
+| **Loupedeck CT** | **Loupedeck Live/Razer Stream Controller** | **Workstation**                |
+| ---------------- | ------------------------------------------ | ------------------------------ |
+| LED Nr: **1**    | LED Nr: **0** (or **Home**)                | **Home**                       |
+| LED Nr: **2**    | LED Nr: **1**                              | **Browsing**                   |
+| LED Nr: **3**    | LED Nr: **2**                              | **digiKam**                    |
+| LED Nr: **4**    | LED Nr: **3**                              | **Photoshop** / **PhotoCraft** |
+| LED Nr: **5**    | LED Nr: **4**                              | **Premiere** / **FilmCraft**   |
+| LED Nr: **6**    | LED Nr: **5**                              | **OBS**                        |
+| LED Nr: **7**    | LED Nr: **6**                              | **Pro Tools** / **SoundCraft** |
+| LED Nr: **8**    | LED Nr: **7**                              | **CalcPad**                    |
+
 
 ---
 
+</br>
+<div align="center">
+
 ## Disclaimers
+
+</div>
+
 
 This profile has been tested on:
 - Loupedeck CT
