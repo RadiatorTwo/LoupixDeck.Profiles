@@ -98,16 +98,16 @@ The **Loupedeck Live S**, instead, requires a [tailored profile](https://github.
 
 The Loupedeck CT, Loupedeck Live and Razer Stream Controller share 8 LED buttons. On a CT they are numbered 1 to 8, while Live and Stream Controller start with home (or zero) then 1 to 7. Pressing each button opens the workstation listed in the table below, while any next press to the same LED button shows the next workstation page.
 
-| **Loupedeck CT** | **Loupedeck Live/Razer Stream Controller** | **Workstation**                |
-| ---------------- | ------------------------------------------ | ------------------------------ |
-| LED Nr: **1**    | LED Nr: **0** (or **Home**)                | **Home**                       |
-| LED Nr: **2**    | LED Nr: **1**                              | **Browsing**                   |
-| LED Nr: **3**    | LED Nr: **2**                              | **digiKam**                    |
-| LED Nr: **4**    | LED Nr: **3**                              | **Photoshop** / **PhotoCraft** |
-| LED Nr: **5**    | LED Nr: **4**                              | **Premiere** / **FilmCraft**   |
-| LED Nr: **6**    | LED Nr: **5**                              | **OBS**                        |
-| LED Nr: **7**    | LED Nr: **6**                              | **Pro Tools** / **SoundCraft** |
-| LED Nr: **8**    | LED Nr: **7**                              | **CalcPad**                    |
+| **Workstation**                | **Loupedeck CT** | **Loupedeck Live/Razer Stream Controller** |
+| ------------------------------ | ---------------- | ------------------------------------------ |
+| **Home**                       | LED Nr: **1**    | LED Nr: **0** (or **Home**)                |
+| **Browsing**                   | LED Nr: **2**    | LED Nr: **1**                              |
+| **digiKam**                    | LED Nr: **3**    | LED Nr: **2**                              |
+| **Photoshop** / **PhotoCraft** | LED Nr: **4**    | LED Nr: **3**                              |
+| **Premiere** / **FilmCraft**   | LED Nr: **5**    | LED Nr: **4**                              |
+| **OBS**                        | LED Nr: **6**    | LED Nr: **5**                              |
+| **Pro Tools** / **SoundCraft** | LED Nr: **7**    | LED Nr: **6**                              |
+| **CalcPad**                    | LED Nr: **8**    | LED Nr: **7**                              |
 
 
 ---
