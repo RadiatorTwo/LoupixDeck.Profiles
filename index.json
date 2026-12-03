@@ -4,10 +4,10 @@
     {
       "id": "360-creator-win-lin-mac",
       "name": "360 Creator",
-      "description": "A single cross-platform profile to launch and control most software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam, etc. It works with the ArtCraft suite, too. Press an LED button to recall a workstation, keep pressing the same LED button for next WS pages. LED Buttons are color coded according to the SW they control. 100% cross-platform: the 360 Creator profile uses a combination of macros and shell commands to launch and control apps independently from your OS.",
+      "description": "A single cross-platform profile to launch and control most software used in the creative industries: Photoshop, Premiere, Pro Tools, OBS, digiKam, etc. It works with the ArtCraft suite, too. Press an LED button to recall a workstation, keep pressing the same LED button for next WS pages. LED Buttons are color coded according to the SW they control. Macros and shell commands launch and control the apps on every OS. A Loupedeck CT uses the same pages; the README maps its extra keys.",
       "author": "Rand0mB0y",
-      "version": "1.0.3",
-      "updatedAt": "2026-12-02T14:04:53+01:00",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-03T12:08:23+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "creative",
@@ -29,7 +29,7 @@
       "kind": "Profile",
       "device": {
         "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
+        "name": "Loupedeck Live, Loupedeck CT",
         "touchButtons": 14,
         "rotaryButtons": 6,
         "hasSideStrips": true
@@ -206,8 +206,8 @@
       "package": {
         "fileName": "360-creator-win-lin-mac.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/360-creator-win-lin-mac/360-creator-win-lin-mac.loupixprofile",
-        "sha256": "749a574089c4d2bc534d2dbfdfc593dc50760809cbb15eb1ba7287707367447d",
-        "size": 1500764
+        "sha256": "59f638903bfec9e59c6ea3be4029985613e36b73a2b672c39f5970149e4db8a8",
+        "size": 1501668
       }
     },
     {
