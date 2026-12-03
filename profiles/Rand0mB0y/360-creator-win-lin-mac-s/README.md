@@ -71,8 +71,8 @@ You have two ways to recall a workstation:
 
 ### Most devices share the same profile, the *Live S* doesn't
 
-The **Loupedeck CT,**  **Loupedeck Live** and **Razer Stream Controller** share identical hardware layout (apart from the bottom "extra" half of the CT). For this reason, their profile has been combined into a single `.loupixprofile` file. 
-The **Loupedeck Live S**, instead, requires a [tailored profile](https://github.com/RadiatorTwo/LoupixDeck.Profiles/tree/master/profiles/Rand0mB0y/360-creator-win-lin-mac-s) due to its different hardware shape.
+The **Loupedeck CT,**  **Loupedeck Live** and **Razer Stream Controller** share identical hardware layout (apart from the bottom "extra" half of the CT). For this reason, their profile has been combined into a single [`.loupixprofile`](https://github.com/RadiatorTwo/LoupixDeck.Profiles/tree/master/profiles/Rand0mB0y/360-creator-win-lin-mac) file. 
+The **Loupedeck Live S**, instead, requires a tailored profile due to its different hardware shape.
 
 
 ---
