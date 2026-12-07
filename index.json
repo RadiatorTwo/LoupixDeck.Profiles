@@ -1206,6 +1206,52 @@
       }
     },
     {
+      "id": "davinci-resolve-ct",
+      "name": "DaVinci Resolve (CT)",
+      "description": "DaVinci Resolve 21 on the Loupedeck CT using only Resolve's default shortcuts. The round buttons switch Resolve pages and the deck follows: Media, Photo, Cut, Edit, Fusion, Color, Fairlight and Deliver each get their own keys, dials and wheel. Toggle keys light up, Fn gives keys a second action, and A-D are arrow keys.",
+      "author": "wayanpalmieri",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-07T11:16:58+01:00",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "davinci-resolve",
+        "resolve",
+        "video",
+        "editing",
+        "color-grading",
+        "audio"
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "kind": "Profile",
+      "device": {
+        "slug": "loupedeck-ct",
+        "name": "Loupedeck CT",
+        "touchButtons": 14,
+        "rotaryButtons": 7,
+        "hasSideStrips": true
+      },
+      "requiredPlugins": [],
+      "commands": [
+        "System.GoHomeWorkspace",
+        "System.GotoWorkspace",
+        "System.KeyCombination",
+        "System.SetLedButtonState"
+      ],
+      "macros": [],
+      "formatVersion": 1,
+      "configSchemaVersion": 13,
+      "appVersion": "1.71.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/wayanpalmieri/davinci-resolve-ct/preview.png",
+      "package": {
+        "fileName": "davinci-resolve-ct.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/wayanpalmieri/davinci-resolve-ct/davinci-resolve-ct.loupixprofile",
+        "sha256": "bcc8e61cfe0024e27ec0453eaaf219e59e493ddc3251580f709ce009461f77cc",
+        "size": 46830
+      }
+    },
+    {
       "id": "digikam-win-lin-mac",
       "name": "digiKam",
       "description": "Rate, flag, delete, rotate, select and switch views. All using dials and buttons. Top left dial controls system volume, useful for video reviewing. It works on any OS.",
