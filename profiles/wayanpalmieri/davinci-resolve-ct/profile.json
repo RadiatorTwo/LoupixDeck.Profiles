@@ -1,0 +1,11 @@
+{
+  "$schema": "../../../profile.schema.json",
+  "id": "davinci-resolve-ct",
+  "name": "DaVinci Resolve (CT)",
+  "description": "DaVinci Resolve 21 on the Loupedeck CT using only Resolve's default shortcuts. The round buttons switch Resolve pages and the deck follows: Media, Photo, Cut, Edit, Fusion, Color, Fairlight and Deliver each get their own keys, dials and wheel. Toggle keys light up, Fn gives keys a second action, and A-D are arrow keys.",
+  "author": "wayanpalmieri",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "tags": [ "davinci-resolve", "resolve", "video", "editing", "color-grading", "audio" ],
+  "platforms": [ "macOS" ]
+}
