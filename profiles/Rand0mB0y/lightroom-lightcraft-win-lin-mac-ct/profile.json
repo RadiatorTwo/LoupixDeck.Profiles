@@ -1,0 +1,11 @@
+{
+  "$schema": "../../../profile.schema.json",
+  "id": "lightroom-lightcraft-win-lin-mac-ct",
+  "name": "Lightroom / LightCraft",
+  "description": "Rate, flag, delete, rotate, select, switch views, flag and more. All using dials and buttons. A multi-page workstation compatible with Windows, macOS and Linux for Loupedeck CT, Live, and Razer Stream Controller.",
+  "author": "Rand0mB0y",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "tags": [ "lightroom", "lrc", "lightcraft", "dam", "photo", "pictures", "images", "adobe", "exif", "metadata" ],
+  "platforms": [ "Windows", "macOS", "Linux" ]
+}
