@@ -1385,6 +1385,135 @@
       }
     },
     {
+      "id": "lightroom-lightcraft-win-lin-mac-ct",
+      "name": "Lightroom / LightCraft",
+      "description": "Rate, flag, delete, rotate, select, switch views, flag and more. All using dials and buttons. A multi-page workstation compatible with Windows, macOS and Linux for Loupedeck CT, Live, and Razer Stream Controller.",
+      "author": "Rand0mB0y",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-18T23:57:06+01:00",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "lightroom",
+        "lrc",
+        "lightcraft",
+        "dam",
+        "photo",
+        "pictures",
+        "images",
+        "adobe",
+        "exif",
+        "metadata"
+      ],
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "kind": "Workspace",
+      "device": {
+        "slug": "loupedeck-ct",
+        "name": "Loupedeck CT",
+        "touchButtons": 14,
+        "rotaryButtons": 7,
+        "hasSideStrips": true
+      },
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.21.0"
+        }
+      ],
+      "commands": [
+        "Audio.Mixer",
+        "Audio.Volume",
+        "Companion.ToggleStop",
+        "System.BrightnessDown",
+        "System.BrightnessUp",
+        "System.KeyCombination",
+        "System.LaunchApp",
+        "System.MouseCombo",
+        "System.MouseScroll",
+        "System.ToggleWindow"
+      ],
+      "macros": [],
+      "formatVersion": 1,
+      "configSchemaVersion": 13,
+      "appVersion": "1.78.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/lightroom-lightcraft-win-lin-mac-ct/preview.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/lightroom-lightcraft-win-lin-mac-ct/screenshots/device-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/lightroom-lightcraft-win-lin-mac-ct/screenshots/device-page2.png"
+      ],
+      "package": {
+        "fileName": "lightroom-lightcraft-win-lin-mac-ct.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/lightroom-lightcraft-win-lin-mac-ct/lightroom-lightcraft-win-lin-mac-ct.loupixprofile",
+        "sha256": "cad62e7e69e5c0143c759ba4c89da271f205829b1eb06b475ed399270a85866b",
+        "size": 16509
+      }
+    },
+    {
+      "id": "lightroom-lightcraft-win-lin-mac-s",
+      "name": "Lightroom / LightCraft",
+      "description": "Rate, flag, delete, rotate, select, switch views, flag and more. All using dials and buttons. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). It works on any OS.",
+      "author": "Rand0mB0y",
+      "version": "1.0.0",
+      "updatedAt": "2026-12-18T23:57:06+01:00",
+      "license": "CC-BY-4.0",
+      "tags": [
+        "lightroom",
+        "lrc",
+        "lightcraft",
+        "dam",
+        "photo",
+        "pictures",
+        "images",
+        "adobe",
+        "exif",
+        "metadata"
+      ],
+      "platforms": [
+        "Windows",
+        "Linux",
+        "macOS"
+      ],
+      "kind": "Workspace",
+      "device": {
+        "slug": "loupedeck-live-s",
+        "name": "Loupedeck Live S",
+        "touchButtons": 15,
+        "rotaryButtons": 2,
+        "hasSideStrips": false
+      },
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.21.0"
+        }
+      ],
+      "commands": [
+        "Audio.Volume",
+        "System.KeyCombination"
+      ],
+      "macros": [],
+      "formatVersion": 1,
+      "configSchemaVersion": 13,
+      "appVersion": "1.78.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/lightroom-lightcraft-win-lin-mac-s/preview.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/lightroom-lightcraft-win-lin-mac-s/screenshots/buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/lightroom-lightcraft-win-lin-mac-s/screenshots/device-page1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/lightroom-lightcraft-win-lin-mac-s/screenshots/device-page2.png"
+      ],
+      "package": {
+        "fileName": "lightroom-lightcraft-win-lin-mac-s.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/lightroom-lightcraft-win-lin-mac-s/lightroom-lightcraft-win-lin-mac-s.loupixprofile",
+        "sha256": "4079f2c5425db8b9a31fb74378bd2ad3affa61adfa6ed204a8621a014912c79a",
+        "size": 8707
+      }
+    },
+    {
       "id": "obs-win-lin-mac",
       "name": "OBS",
       "description": "Enable recording/streaming, switch scenes, launch clips, mute/unmute sources and control volumes. All at your finger tips in a single stylish page. 100% cross-platform: works on any OS.",
