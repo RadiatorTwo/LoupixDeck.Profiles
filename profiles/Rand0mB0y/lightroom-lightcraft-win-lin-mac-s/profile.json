@@ -1,0 +1,11 @@
+{
+  "$schema": "../../../profile.schema.json",
+  "id": "lightroom-lightcraft-win-lin-mac-s",
+  "name": "Lightroom / LightCraft",
+  "description": "Rate, flag, delete, rotate, select, switch views, flag and more. All using dials and buttons. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). It works on any OS.",
+  "author": "Rand0mB0y",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "tags": [ "lightroom", "lrc", "lightcraft", "dam", "photo", "pictures", "images", "adobe", "exif", "metadata" ],
+  "platforms": [ "Windows", "Linux", "macOS" ]
+}
