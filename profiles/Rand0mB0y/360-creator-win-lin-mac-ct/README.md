@@ -22,7 +22,7 @@ _A single cross-platform profile to launch and control most software used in the
 
 
 *360 Creator*  is available for **Loupedeck CT**, **Loupedeck Live**,  **Loupedeck Live S** and **Razer Stream Controller**. 
-Loupedeck CT, Live and Razer Stram Controller use the same *360 Creator* profile, while the Loupedeck Live S requires a separate one due to its different button and dial layout. Therefore, if you use a Loupedeck Live you can comfortably load the *360 Creator* profile even if it was originally created for the CT device, centre wheel and extra buttons will simply be ignored.
+Loupedeck CT, Live and Razer Stream Controller use the same *360 Creator* profile, while the Loupedeck Live S requires a separate one due to its different button and dial layout. Therefore, if you use a Loupedeck Live you can comfortably load the *360 Creator* profile even if it was originally created for the CT device, centre wheel and extra buttons will simply be ignored.
 
 The *360 Creator* profile is, also, 100% cross-platform. Meaning that the profile has been created in a way that allows it to work the same way for Windows, macOS and most Linux distros/DEs. Being cross-platform allows *360 Creator* to be even synced across different workstations with different OSs, if you use Syncthing, or similar.
 
@@ -56,10 +56,10 @@ Every workstation is interconnected within the *360 Creator* profile, and workst
 
 You have two ways to recall a workstation:
 1. **Launch an app from the home workstation**. Then a combination of macros and small scripts will open the correct software according to your OS (if the software is already running, then the script will focus or maximize its window instead of opening a second session)*. Immediately after, the appropriate workstation will automatically open on your device.
-2. **Use the round LED buttons**. Each round button correspond to a workstation and its color coded to the software it controls (e.g. violet for Premiere). Press the rond button once to open a workstation, then keep pressing the same round LED button to go to the next workspace touch/dial page.
+2. **Use the round LED buttons**. Each round button correspond to a workstation and its color coded to the software it controls (e.g. violet for Premiere). Press the round button once to open a workstation, then keep pressing the same round LED button to go to the next workspace touch/dial page.
 
 
-_*Note: If a software is uninstalled on your computer (e.g. _OBS Studio_ is currently uninstalled on your PC), then the assigned macro script will simply do nothing when pressing the relevant touch button. You can safely delete any irrelevent buttons/workspaces, or keep them if you intend to install the related software in the future._
+_*Note: If a software is uninstalled on your computer (e.g. _OBS Studio_ is currently uninstalled on your PC), then the assigned macro script will simply do nothing when pressing the relevant touch button. You can safely delete any irrelevant buttons/workspaces, or keep them if you intend to install the related software in the future._
 
 </br>
 
@@ -82,12 +82,12 @@ The following table shows which workstation is recalled when pressing a round LE
 | **digiKam**                    | Use touch button in "*FOSS Art*" folder | Use touch button in "*FOSS Art*" folder | Use touch button in "*FOSS Art*" folder  |
 
 
-_*NOTE: The second touch page of the **Home** workspace is left blank intentiously, so that it can be customized by the user the way they like._
+_*NOTE: The second touch page of the **Home** workspace is left blank on purpose, so that it can be customized by the user the way they like._
 
 **Many buttons & dials retain their position even after switching workspaces**
 
 When creating the *360 Creator* profile, an effort was made to retain as much as possible buttons and dials positions even after switching to different workspaces. For example, volume's dial, mouse scroll, copy/paste, undo/redo are always at the same button/dial number whether you are using the Premiere, Photoshop, Pro Tools or other workstations.
-Furthermore, the colors of the touch buttons' symbools retain the same color across different workstations, too (e.g. "copy" is always yellow and "paste" is always green).
+Furthermore, the colors of the touch buttons' symbols retain the same color across different workstations, too (e.g. "copy" is always yellow and "paste" is always green).
 This helps building muscle memory and increase the likeliness that you will use those buttons, since you always find them in an expected position.
 
 **Minimalist Approach**
@@ -278,7 +278,7 @@ The twelve square keys are mapped as you would expect following their labels on 
 | Fn + B   | Key Combination `CmdOrCtrl+x`       | Cut                                                           |
 | Fn + C   | Key Combination `CmdOrCtrl+c`       | Copy                                                          |
 | Fn + D   | Key Combination `CmdOrCtrl+d`       | Duplicate                                                     |
-| Fn + E   | Key Combination `CmdOrCtrl+v`       | Paste (it's `Escape` without golding `Fn`)                    |
+| Fn + E   | Key Combination `CmdOrCtrl+v`       | Paste (it's `Escape` without holding `Fn`)                    |
 
 </br>
 
