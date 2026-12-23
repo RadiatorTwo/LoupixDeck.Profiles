@@ -1,10 +1,10 @@
 {
   "$schema": "../../../profile.schema.json",
-  "id": "premiere-filmcraft-win-lin-mac",
+  "id": "premiere-filmcraft-win-lin-mac-ct",
   "name": "Premiere / FilmCraft",
   "description": "Zoom in/out, scroll the timeline, control system volume, add markers, pick your tools, export and more; all using touch buttons and dials. 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
   "author": "Rand0mB0y",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "CC-BY-4.0",
   "tags": [ "premiere", "filmcraft", "adobe", "artcraft", "video", "editing", "clip", "movie", "film", "short" ],
   "platforms": [ "Windows", "Linux", "macOS" ]
