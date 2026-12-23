@@ -709,10 +709,10 @@
     {
       "id": "browsing-win-lin-mac-s",
       "name": "Browsing",
-      "description": "Multiple touch pages filled with handy links to the most common websites that use a curated set of icons. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). It works on any OS.",
+      "description": "Multiple touch pages filled with handy links to the most common websites that use a curated set of icons. It uses Dial Labels, so you always know what your rotary encoders do. It works on any OS.",
       "author": "Rand0mB0y",
       "version": "1.0.5",
-      "updatedAt": "2026-11-30T22:46:23+01:00",
+      "updatedAt": "2026-12-23T15:12:21+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "browser",
@@ -837,10 +837,10 @@
     {
       "id": "calcpad-win-lin-mac-s",
       "name": "CalcPad",
-      "description": "Turn your Live S into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. When using a calculator, push the top dial for totals and bottom dial to reset. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). It works on any OS.",
+      "description": "Turn your Live S into a numpad and use touch buttons to enter numbers instead of mouse and keyboard. When using a calculator, push the top dial for totals and bottom dial to reset. It uses Dial Labels, so you always know what your rotary encoders do. It works on any OS.",
       "author": "Rand0mB0y",
       "version": "1.0.2",
-      "updatedAt": "2026-11-30T22:46:28+01:00",
+      "updatedAt": "2026-12-23T15:12:21+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "calculator",
@@ -883,12 +883,12 @@
       }
     },
     {
-      "id": "cubase-win-lin-mac",
+      "id": "cubase-win-lin-mac-ct",
       "name": "Cubase",
       "description": "Scroll, scrub and zoom using dials to speed up editing sessions. Plus quick action buttons at your finger tips will help you entering the right zone when tracking your own instrument. The first button's page is more intended for recording, page 2 is for editing. 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-12-02T14:04:43+01:00",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-23T15:11:53+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "daw",
@@ -908,41 +908,47 @@
       ],
       "kind": "Workspace",
       "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
+        "slug": "loupedeck-ct",
+        "name": "Loupedeck CT",
         "touchButtons": 14,
-        "rotaryButtons": 6,
+        "rotaryButtons": 7,
         "hasSideStrips": true
       },
-      "requiredPlugins": [],
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.21.0"
+        }
+      ],
       "commands": [
+        "Audio.Volume",
         "System.KeyCombination",
         "System.MouseScroll"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac/preview.png",
+      "appVersion": "1.80.1",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-ct/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac/screenshots/device-page-2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-ct/screenshots/cubase-buttons-page-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-ct/screenshots/cubase-buttons-page-2.png"
       ],
       "package": {
-        "fileName": "cubase-win-lin-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac/cubase-win-lin-mac.loupixprofile",
-        "sha256": "d0b2f6ce09f39a55f142cc95febdd615622f2371dece6122a05226bb5b03c49b",
-        "size": 8811
+        "fileName": "cubase-win-lin-mac-ct.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-ct/cubase-win-lin-mac-ct.loupixprofile",
+        "sha256": "70d6806f8e51237ac4cd32fa4620627bc5334e8cf3a83e2d4c94786250c9b4bb",
+        "size": 12850
       }
     },
     {
       "id": "cubase-win-lin-mac-s",
       "name": "Cubase",
-      "description": "Scroll, scrub and zoom using dials to speed up editing sessions. Plus quick action buttons at your finger tips will help you entering the right zone when tracking your own instrument. The first button's page is more intended for recording, page 2 is for editing. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS.",
+      "description": "Scroll, scrub and zoom using dials to speed up editing sessions. Plus quick action buttons at your finger tips will help you entering the right zone when tracking your own instrument. The first button's page is more intended for recording, page 2 is for editing. It uses Dial Labels, so you always know what your rotary encoders do. 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.1",
-      "updatedAt": "2026-12-02T14:04:43+01:00",
+      "version": "1.0.2",
+      "updatedAt": "2026-12-23T15:11:53+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "daw",
@@ -986,18 +992,17 @@
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
+      "appVersion": "1.71.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/screenshots/device-page-2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/screenshots/cubase-buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/screenshots/cubase-device-page-1.png"
       ],
       "package": {
         "fileName": "cubase-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/cubase-win-lin-mac-s/cubase-win-lin-mac-s.loupixprofile",
-        "sha256": "bb1e031e8b575ef324b62e612fa2b5629cbf3b2b0e25fea6288975806ec9abd6",
-        "size": 9433
+        "sha256": "0a0ee08fdb59fb0840886fb166f1a16f28dcce0554c176717d0e576cb8dde89e",
+        "size": 14534
       }
     },
     {
@@ -1047,12 +1052,12 @@
       }
     },
     {
-      "id": "digikam-win-lin-mac",
+      "id": "digikam-win-lin-mac-ct",
       "name": "digiKam",
       "description": "Rate, flag, delete, rotate, select and switch views. All using dials and buttons. Top left dial controls system volume, useful for video reviewing. It works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-30T22:46:32+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-23T15:11:58+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "digikam",
@@ -1072,25 +1077,25 @@
       ],
       "kind": "Workspace",
       "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
+        "slug": "loupedeck-ct",
+        "name": "Loupedeck CT",
         "touchButtons": 14,
-        "rotaryButtons": 6,
+        "rotaryButtons": 7,
         "hasSideStrips": true
       },
       "requiredPlugins": [
         {
           "id": "audio",
           "name": "Audio",
-          "version": "1.20.0"
+          "version": "1.21.0"
         }
       ],
       "commands": [
-        "Audio.MuteToggle",
+        "Audio.Mixer",
         "Audio.Volume",
+        "Companion.ToggleStop",
         "System.BrightnessDown",
         "System.BrightnessUp",
-        "System.DeviceToggle",
         "System.KeyCombination",
         "System.LaunchApp",
         "System.MouseScroll",
@@ -1099,25 +1104,25 @@
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac/preview.png",
+      "appVersion": "1.80.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-ct/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac/screenshots/device-page-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-ct/screenshots/digikam-buttons-page-1.png"
       ],
       "package": {
-        "fileName": "digikam-win-lin-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac/digikam-win-lin-mac.loupixprofile",
-        "sha256": "e6b9dc30d39415aae4abef7fddcee047268bbf2b3e93aa6c9432d0b7c8564c93",
-        "size": 10106
+        "fileName": "digikam-win-lin-mac-ct.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-ct/digikam-win-lin-mac-ct.loupixprofile",
+        "sha256": "5521722238751111b28d8f85d12c8ff2ad58faf066de84f0be88cb1dab0eeee8",
+        "size": 13785
       }
     },
     {
       "id": "digikam-win-lin-mac-s",
       "name": "digiKam",
-      "description": "Rate, flag, delete, rotate, select and switch views. All using dials and buttons. Top left dial controls system volume, useful for video reviewing. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). It works on any OS.",
+      "description": "Rate, flag, delete, rotate, select and switch views. All using dials and buttons. Top left dial controls system volume, useful for video reviewing. It uses Dial Labels, so you always know what your rotary encoders do. It works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-30T22:46:32+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-23T15:11:58+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "digikam",
@@ -1147,7 +1152,7 @@
         {
           "id": "audio",
           "name": "Audio",
-          "version": "1.20.0"
+          "version": "1.21.0"
         }
       ],
       "commands": [
@@ -1159,24 +1164,24 @@
         "System.KeyCombination",
         "System.LaunchApp",
         "System.MouseScroll",
+        "System.NextPage",
         "System.NextRotaryPage",
         "System.ToggleWindow"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
+      "appVersion": "1.81.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/screenshots/buttons-page1-dial2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/screenshots/device-page1-dial1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/screenshots/device-page1-dial2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/screenshots/digikam-buttons-page1-dial2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/screenshots/digikam-device-page-1.png"
       ],
       "package": {
         "fileName": "digikam-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/digikam-win-lin-mac-s/digikam-win-lin-mac-s.loupixprofile",
-        "sha256": "7bbf33c538c94e870653f005ba2007868a2743e66bad691caaf8e7d72eadf3dc",
-        "size": 11836
+        "sha256": "4f82d17ed4da2aeb23f74a7ee8ff7daf3abdd17dfef52f25f7c3c75ee9c97d75",
+        "size": 16919
       }
     },
     {
@@ -1309,12 +1314,12 @@
       }
     },
     {
-      "id": "obs-win-lin-mac",
+      "id": "obs-win-lin-mac-ct",
       "name": "OBS",
       "description": "Enable recording/streaming, switch scenes, launch clips, mute/unmute sources and control volumes. All at your finger tips in a single stylish page. 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-30T22:46:37+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-23T15:12:02+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "obs",
@@ -1334,17 +1339,17 @@
       ],
       "kind": "Workspace",
       "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
+        "slug": "loupedeck-ct",
+        "name": "Loupedeck CT",
         "touchButtons": 14,
-        "rotaryButtons": 6,
+        "rotaryButtons": 7,
         "hasSideStrips": true
       },
       "requiredPlugins": [
         {
           "id": "audio",
           "name": "Audio",
-          "version": "1.20.0"
+          "version": "1.21.0"
         },
         {
           "id": "audio.volume-bars",
@@ -1357,6 +1362,7 @@
         }
       ],
       "commands": [
+        "Audio.Mixer",
         "Audio.MuteToggle",
         "Audio.Volume",
         "System.BrightnessDown",
@@ -1373,27 +1379,26 @@
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac/preview.png",
+      "appVersion": "1.80.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-ct/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac/screenshots/buttons-page-1-toggled-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac/screenshots/device-page-1-toggled-0.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac/screenshots/device-page-1-toggled-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-ct/screenshots/obs-buttons-1-unpressed.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-ct/screenshots/obs-buttons-2-pressed.png"
       ],
       "package": {
-        "fileName": "obs-win-lin-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac/obs-win-lin-mac.loupixprofile",
-        "sha256": "173a75973850730b521125f1e0d929413503dcfe0e3fb859a28d7a365c77ef43",
-        "size": 12739
+        "fileName": "obs-win-lin-mac-ct.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-ct/obs-win-lin-mac-ct.loupixprofile",
+        "sha256": "56b1cd6f121d03993ce6b432141f97790f820c8a8cd402748da7befc2ebad3dd",
+        "size": 15059
       }
     },
     {
       "id": "obs-win-lin-mac-s",
       "name": "OBS",
-      "description": "Enable recording/streaming, switch scenes, launch clips, mute/unmute sources and control volumes. All at your finger tips in a single stylish page. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS.",
+      "description": "Enable recording/streaming, switch scenes, launch clips, mute/unmute sources and control volumes. All at your finger tips in a single stylish page. It uses Dial Labels, so you always know what your rotary encoders do. 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-11-30T22:46:37+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-23T15:12:02+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "obs",
@@ -1423,7 +1428,7 @@
         {
           "id": "audio",
           "name": "Audio",
-          "version": "1.20.0"
+          "version": "1.21.0"
         },
         {
           "id": "audio.volume-bars",
@@ -1455,27 +1460,26 @@
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
+      "appVersion": "1.81.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/screenshots/buttons-page-1-toggled-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/screenshots/device-page-1-toggled-0.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/screenshots/device-page-1-toggled-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/screenshots/obs-buttons-2-pressed.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/screenshots/obs-device-page-1.png"
       ],
       "package": {
         "fileName": "obs-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/obs-win-lin-mac-s/obs-win-lin-mac-s.loupixprofile",
-        "sha256": "b948395c065b2c62eb063cd39ede7d1d1b86bee95e48e1075b2fbb4e61698386",
-        "size": 14509
+        "sha256": "d690ab213567b26223017977c862fca33af17cded96948577bd3e8f1dc9bb6d1",
+        "size": 19642
       }
     },
     {
-      "id": "photoshop-photocraft-win-lin-mac",
+      "id": "photoshop-photocraft-win-lin-mac-ct",
       "name": "Photoshop / PhotoCraft",
       "description": "Zoom in/out, control brush sizes/styles, pick your tools and have your modifiers at hand. Combine this Workspace with a Wacom tablet and you will hardly have to reach for your keyboard and mouse again. 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
       "author": "Rand0mB0y",
-      "version": "1.0.3",
-      "updatedAt": "2026-11-30T22:46:46+01:00",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-23T15:12:06+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "photoshop",
@@ -1496,45 +1500,53 @@
       ],
       "kind": "Workspace",
       "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
+        "slug": "loupedeck-ct",
+        "name": "Loupedeck CT",
         "touchButtons": 14,
-        "rotaryButtons": 6,
+        "rotaryButtons": 7,
         "hasSideStrips": true
       },
-      "requiredPlugins": [],
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.21.0"
+        }
+      ],
       "commands": [
+        "Audio.Volume",
         "System.KeyCombination",
         "System.Macro"
       ],
       "macros": [
         "Modifier Alt",
         "Modifier Control",
-        "Modifier Shift"
+        "Modifier Shift",
+        "Photoshop Hardness Decrease",
+        "Photoshop Hardness Increase"
       ],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac/preview.png",
+      "appVersion": "1.80.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-ct/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac/screenshots/device-page-2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-ct/screenshots/photoshop-buttons-page-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-ct/screenshots/photoshop-buttons-page-2.png"
       ],
       "package": {
-        "fileName": "photoshop-photocraft-win-lin-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac/photoshop-photocraft-win-lin-mac.loupixprofile",
-        "sha256": "194b481a037c2a039250bd3b896cf5a384df446347254efdaf281ec02772e404",
-        "size": 8701
+        "fileName": "photoshop-photocraft-win-lin-mac-ct.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-ct/photoshop-photocraft-win-lin-mac-ct.loupixprofile",
+        "sha256": "8b2c97db5ef7302f263ad67ae1173931510183d0b1616ade86b1d43d26fbb5cc",
+        "size": 13489
       }
     },
     {
       "id": "photoshop-photocraft-win-lin-mac-s",
       "name": "Photoshop / PhotoCraft",
-      "description": "Zoom in/out, control brush sizes/styles, pick your tools and have your modifiers at hand. Combine this Workspace with a Wacom tablet and you will hardly have to reach for your keyboard and mouse again. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
+      "description": "Zoom in/out, control brush sizes/styles, pick your tools and have your modifiers at hand. Combine this Workspace with a Wacom tablet and you will hardly have to reach for your keyboard and mouse again. It uses Dial Labels, so you always know what your rotary encoders do. 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
       "author": "Rand0mB0y",
-      "version": "1.0.3",
-      "updatedAt": "2026-11-30T22:46:46+01:00",
+      "version": "1.0.4",
+      "updatedAt": "2026-12-23T15:12:06+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "photoshop",
@@ -1573,27 +1585,26 @@
       ],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
+      "appVersion": "1.81.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/screenshots/device-page-2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/screenshots/photoshop-buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/screenshots/photoshop-device-page-1.png"
       ],
       "package": {
         "fileName": "photoshop-photocraft-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/photoshop-photocraft-win-lin-mac-s/photoshop-photocraft-win-lin-mac-s.loupixprofile",
-        "sha256": "b0cbce3c3e031638f095938b8ea644fc225db13201d83a046999648055c237ef",
-        "size": 7701
+        "sha256": "fb7b0f9cebb58670753a2b7ba32f7820f3f43a28d26bc426ce6d09d3080ff9d0",
+        "size": 7850
       }
     },
     {
-      "id": "premiere-filmcraft-win-lin-mac",
+      "id": "premiere-filmcraft-win-lin-mac-ct",
       "name": "Premiere / FilmCraft",
       "description": "Zoom in/out, scroll the timeline, control system volume, add markers, pick your tools, export and more; all using touch buttons and dials. 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
       "author": "Rand0mB0y",
-      "version": "1.0.0",
-      "updatedAt": "2026-11-30T22:46:50+01:00",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T15:12:11+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "premiere",
@@ -1614,21 +1625,21 @@
       ],
       "kind": "Workspace",
       "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
+        "slug": "loupedeck-ct",
+        "name": "Loupedeck CT",
         "touchButtons": 14,
-        "rotaryButtons": 6,
+        "rotaryButtons": 7,
         "hasSideStrips": true
       },
       "requiredPlugins": [
         {
           "id": "audio",
           "name": "Audio",
-          "version": "1.20.0"
+          "version": "1.21.0"
         }
       ],
       "commands": [
-        "Audio.MuteToggle",
+        "Audio.Mixer",
         "Audio.Volume",
         "System.KeyCombination",
         "System.KeySequence",
@@ -1642,27 +1653,26 @@
       ],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac/preview.png",
+      "appVersion": "1.80.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-ct/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac/screenshots/device-page-2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-ct/screenshots/premiere-buttons-page-1.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-ct/screenshots/premiere-buttons-page-2.png"
       ],
       "package": {
-        "fileName": "premiere-filmcraft-win-lin-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac/premiere-filmcraft-win-lin-mac.loupixprofile",
-        "sha256": "39513357f6a9817bc5a5cb913983280f9b70d803a63c37c2cfcbd07b2e6ecc2c",
-        "size": 9019
+        "fileName": "premiere-filmcraft-win-lin-mac-ct.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-ct/premiere-filmcraft-win-lin-mac-ct.loupixprofile",
+        "sha256": "b3a0f2db4fc88c6a9c0142050290200775b2faae756eef53ff6dc696433826a1",
+        "size": 13965
       }
     },
     {
       "id": "premiere-filmcraft-win-lin-mac-s",
       "name": "Premiere / FilmCraft",
-      "description": "Zoom in/out, scroll the timeline, control system volume, add markers, pick your tools, export and more; all using touch buttons and dials. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
+      "description": "Zoom in/out, scroll the timeline, control system volume, add markers, pick your tools, export and more; all using touch buttons and dials. It uses Dial Labels, so you always know what your rotary encoders do. 100% cross-platform: works on any OS. For Adobe and ArtCraft products.",
       "author": "Rand0mB0y",
-      "version": "1.0.0",
-      "updatedAt": "2026-11-30T22:46:50+01:00",
+      "version": "1.0.1",
+      "updatedAt": "2026-12-23T15:12:11+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "premiere",
@@ -1693,7 +1703,7 @@
         {
           "id": "audio",
           "name": "Audio",
-          "version": "1.20.0"
+          "version": "1.21.0"
         }
       ],
       "commands": [
@@ -1711,27 +1721,26 @@
       ],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
+      "appVersion": "1.81.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/screenshots/device-page-2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/screenshots/premiere-buttons-page-2.png",
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/screenshots/premiere-device-page-1.png"
       ],
       "package": {
         "fileName": "premiere-filmcraft-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/premiere-filmcraft-win-lin-mac-s/premiere-filmcraft-win-lin-mac-s.loupixprofile",
-        "sha256": "8584e1950062b55e264f6f71e4a306afb6ca9e27a60702769259d92e858f597f",
-        "size": 8382
+        "sha256": "0eaa977427c6661714fc5a16ea5c5d600ab7e029cdc328b6ceea28297a4a1fad",
+        "size": 8415
       }
     },
     {
-      "id": "protools-soundcraft-win-lin-mac",
+      "id": "protools-soundcraft-win-lin-mac-ct",
       "name": "Pro Tools / SoundCraft",
       "description": "Scroll, scrub and zoom using dials allow faster and more precise editing. Plus quick action buttons at your finger tips helps you entering the right zone when tracking your own instrument. 100% cross-platform: works on any OS. Compatible with Pro Tools and SoundCraft DAWs.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-12-02T14:04:48+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-23T15:12:16+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "daw",
@@ -1748,39 +1757,46 @@
       ],
       "kind": "Workspace",
       "device": {
-        "slug": "loupedeck-live",
-        "name": "Loupedeck Live",
+        "slug": "loupedeck-ct",
+        "name": "Loupedeck CT",
         "touchButtons": 14,
-        "rotaryButtons": 6,
+        "rotaryButtons": 7,
         "hasSideStrips": true
       },
-      "requiredPlugins": [],
+      "requiredPlugins": [
+        {
+          "id": "audio",
+          "name": "Audio",
+          "version": "1.21.0"
+        }
+      ],
       "commands": [
+        "Audio.Volume",
         "System.KeyCombination",
         "System.MouseCombo"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
-      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac/preview.png",
+      "appVersion": "1.80.0",
+      "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-ct/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac/screenshots/device-page-1.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-ct/screenshots/7-protools-buttons-page-1.png"
       ],
       "package": {
-        "fileName": "protools-soundcraft-win-lin-mac.loupixprofile",
-        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac/protools-soundcraft-win-lin-mac.loupixprofile",
-        "sha256": "0b9f35bae70b366e907565b4a26b090e8223286bfe3cd2fad1b3b885539de8bf",
-        "size": 6439
+        "fileName": "protools-soundcraft-win-lin-mac-ct.loupixprofile",
+        "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-ct/protools-soundcraft-win-lin-mac-ct.loupixprofile",
+        "sha256": "6197fba1e9849a692f203282b4dacad4c6aa2c6192a25ec5bcad1dd9b55c46d1",
+        "size": 8795
       }
     },
     {
       "id": "protools-soundcraft-win-lin-mac-s",
       "name": "Pro Tools / SoundCraft",
-      "description": "Scroll, scrub and zoom using dials allow faster and more precise editing. Plus quick action buttons at your finger tips helps you entering the right zone when tracking your own instrument. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS. Compatible with Pro Tools and SoundCraft DAWs.",
+      "description": "Scroll, scrub and zoom using dials allow faster and more precise editing. Plus quick action buttons at your finger tips helps you entering the right zone when tracking your own instrument. It uses Dial Labels, so you always know what your rotary encoders do. 100% cross-platform: works on any OS. Compatible with Pro Tools and SoundCraft DAWs.",
       "author": "Rand0mB0y",
-      "version": "1.0.2",
-      "updatedAt": "2026-12-02T14:04:48+01:00",
+      "version": "1.0.3",
+      "updatedAt": "2026-12-23T15:12:16+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "daw",
@@ -1807,7 +1823,7 @@
         {
           "id": "audio",
           "name": "Audio",
-          "version": "1.20.0"
+          "version": "1.21.0"
         }
       ],
       "commands": [
@@ -1816,23 +1832,22 @@
         "System.MouseClick",
         "System.MouseCombo",
         "System.MouseScroll",
+        "System.NextPage",
         "System.NextRotaryPage"
       ],
       "macros": [],
       "formatVersion": 1,
       "configSchemaVersion": 13,
-      "appVersion": "1.69.0",
+      "appVersion": "1.81.0",
       "preview": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/preview.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/screenshots/buttons-page-2.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/screenshots/device-page-1.png",
-        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/screenshots/device-page-2.png"
+        "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/screenshots/protools-device-page-1.png"
       ],
       "package": {
         "fileName": "protools-soundcraft-win-lin-mac-s.loupixprofile",
         "downloadUrl": "https://raw.githubusercontent.com/RadiatorTwo/LoupixDeck.Profiles/master/profiles/Rand0mB0y/protools-soundcraft-win-lin-mac-s/protools-soundcraft-win-lin-mac-s.loupixprofile",
-        "sha256": "f7be903c90188a7e341282ff35b56fa0df888a9fe7bc507a789722c83e806301",
-        "size": 7589
+        "sha256": "44fa44c76949058abe8dc1b11d361010c70bceca721b6cce70eb6c9908429e23",
+        "size": 12595
       }
     },
     {
@@ -1910,10 +1925,10 @@
     {
       "id": "selfhosting-win-lin-mac-s",
       "name": "Self-Hosting",
-      "description": "Access the GUI of most services and dash panels: GetHomepage, Home Assistant, Proxmox VE, TrueNAS, Immich, Jellyfin, AdGuard Home, Dockge, Syncthing, Paperless, unRAID, Nextcloud, Beszel, Norish, etc. It uses Dial Labels, so you always know what your rotary encoders do (make sure to enable Dial Labels in Settings → Pages). 100% cross-platform: works on any OS.",
+      "description": "Access the GUI of most services and dash panels: GetHomepage, Home Assistant, Proxmox VE, TrueNAS, Immich, Jellyfin, AdGuard Home, Dockge, Syncthing, Paperless, unRAID, Nextcloud, Beszel, Norish, etc. It uses Dial Labels, so you always know what your rotary encoders do. 100% cross-platform: works on any OS.",
       "author": "Rand0mB0y",
       "version": "1.0.3",
-      "updatedAt": "2026-11-30T22:46:59+01:00",
+      "updatedAt": "2026-12-23T15:12:21+01:00",
       "license": "CC-BY-4.0",
       "tags": [
         "selfhosting",
